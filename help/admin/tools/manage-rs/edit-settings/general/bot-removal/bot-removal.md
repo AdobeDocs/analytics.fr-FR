@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Data quality
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0ba418a49e6a226540e0791f0138027566022d6f
+source-git-commit: 49d506c48f136a15587f0576edf7bd4032034722
 workflow-type: tm+mt
-source-wordcount: '778'
-ht-degree: 48%
+source-wordcount: '1083'
+ht-degree: 35%
 ---
 # Suppression de robots dans Adobe Analytics
 
@@ -49,6 +49,22 @@ Les méthodes de filtrage de robots standard et personnalisées sont prises en c
 | Règles de robots personnalisées | Vous pouvez définir et ajouter des règles de robots personnalisées basées sur des agents utilisateur, des adresses IP ou des plages d’adresses IP. |
 
 Pour plus d’informations, voir [Comprendre et configurer les règles de robots](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-rules.md).
+
+## Utiliser le score de robots d’Edge Network {#edge-bot-score}
+
+Si vous envoyez des données à Adobe Analytics via Adobe Experience Platform Edge Network, vous pouvez également utiliser la [détection des robots de flux de données](https://experienceleague.adobe.com/fr/docs/experience-platform/datastreams/bot-detection). La détection des robots des flux de données ajoute un score de robots de `0` à `1` à chaque événement, où `0` signifie que l’événement n’est pas considéré comme du trafic de robots. Selon la configuration de votre flux de données, le score peut inclure des valeurs décimales qui reflètent le degré de confiance de l’Edge Network dans le fait qu’un événement provient d’un robot.
+
+Les données Analytics envoyées via Edge Network passent par les deux systèmes : la détection des robots des trains de données ajoute le score de robots, puis Analytics applique les [règles de robots de votre suite de rapports](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/bot-rules.md). Les règles de robots Analytics n’utilisent pas le score de robots. Par conséquent, le score ne supprime aucune donnée des rapports de manière isolée. Comme les règles de robots Analytics suppriment déjà les accès qu’elles correspondent, le score de robots est plus utile pour le trafic que ces règles n’attrapent pas, comme les événements signalés par la détection basée sur un signal ou par les règles de détection de robots des trains de données. Pour utiliser le score de robots dans vos rapports :
+
+1. Créez une [règle de traitement](/help/admin/tools/manage-rs/edit-settings/general/processing-rules/pr-overview.md) qui copie la variable de données contextuelles `a.x.botdetection.score` dans eVar. Le score est obtenu en tant que variable de données contextuelles, car `botDetection.score` ne fait pas partie des [champs XDM mappés automatiquement par Analytics](/help/implement/aep-edge/xdm-var-mapping.md).
+1. Dans les [paramètres](/help/admin/tools/manage-rs/edit-settings/conversion-var-admin/conversion-var-admin.md) d’eVar, définissez **[!UICONTROL Expire après]** sur **[!UICONTROL Accès]** afin que chaque score s’applique uniquement à l’événement d’où il provient.
+1. [Créez un segment](/help/components/segmentation/segmentation-workflow/seg-build.md) qui exclut les valeurs de score de robots que vous considérez comme du trafic de robots. Appliquez le segment à vos projets Analysis Workspace ou utilisez-le dans une [suite de rapports virtuelle](/help/components/vrs/vrs-about.md) pour supprimer ce trafic de tous les rapports.
+
+>[!TIP]
+>
+>Les valeurs d’eVar sont au format texte. Les segments ne peuvent donc pas comparer numériquement les scores des robots. Utilisez plutôt des opérateurs de texte, tels que **[!UICONTROL égal à]** `1` ou **[!UICONTROL commence par]** `0.9`.
+
+Pour générer des rapports également sur le nom du robot ou de la règle qui correspond, mappez `a.x.botdetection.name` à une seconde eVar.
 
 ## Utiliser une combinaison d’outils Adobe
 
@@ -78,7 +94,7 @@ Maintenant que vous avez identifié les robots à l’aide de segments, l’éta
 
 ![](/help/admin/tools/manage-rs/edit-settings/general/bot-removal/assets/bot-dwh-3.png)
 
-N’oubliez pas d’utiliser [!UICONTROL identifiant visiteur Experience Cloud] comme dimension et d’appliquer le segment « Robots ».
+N’oubliez pas d’utiliser [!UICONTROL l’identifiant visiteur Experience Cloud] comme dimension et d’appliquer le segment « Robots ».
 
 ### Étape 4 : renvoyer cette liste à Adobe en tant qu’attribut du client
 
@@ -111,7 +127,7 @@ Définissez au moins un rappel mensuel pour identifier et filtrer les nouveaux r
 
 >[!MORELIKETHIS]
 >
->* [Meilleur Blocage Des Robots (Partie 1) : Principes De Base](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-blogs/better-bot-blocking-part-1-the-basics/ba-p/715839?profile.language=fr)
->* [Meilleur blocage des robots (partie 2) : identification des robots et utilisation de CIDR](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-blogs/better-bot-blocking-part-2-identifying-bots-and-leveraging-cidr/ba-p/722132?profile.language=fr)
->* [Meilleur Blocage Des Robots (Partie 3) : Le Gouverneur D’Accès](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-blogs/better-bot-blocking-part-3-the-hit-governor/ba-p/727051?profile.language=fr)
+>* [Amélioration Du Blocage Des Robots (Partie 1) : Principes De Base](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-blogs/better-bot-blocking-part-1-the-basics/ba-p/715839?profile.language=fr)
+>* [Amélioration du blocage des robots (partie 2) : identification des robots et utilisation de CIDR](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-blogs/better-bot-blocking-part-2-identifying-bots-and-leveraging-cidr/ba-p/722132?profile.language=fr)
+>* [Amélioration Du Blocage Des Robots (Partie 3) : Le Gouverneur D’Accès](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-blogs/better-bot-blocking-part-3-the-hit-governor/ba-p/727051?profile.language=fr)
 
