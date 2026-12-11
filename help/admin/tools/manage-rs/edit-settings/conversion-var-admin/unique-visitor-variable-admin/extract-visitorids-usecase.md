@@ -1,6 +1,6 @@
 ---
 description: Data Warehouse offre une fonctionnalité qui vous permet d’extraire une liste d’identifiants visiteur. Ces identifiants ne sont pas des identifiants de cookie, mais des identifiants que vous capturez dans l’une de vos variables de conversion. Bien qu’il existe d’autres façons d’obtenir ces informations, l’exemple suivant est un raccourci pour générer une requête Data Warehouse.
-title: Scénario d’utilisation - Extraction d’ID de visiteur
+title: Cas d’utilisation - Extraction d’identifiants visiteur
 feature: Admin Tools
 role: Admin
 exl-id: b1fc41af-31c7-42cd-aab7-0c659577781d
@@ -24,16 +24,14 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 38cd05960c27b0bec0a713cb833907f4a658013e
 workflow-type: tm+mt
-source-wordcount: 399
+source-wordcount: '399'
 ht-degree: 6%
-
 ---
-
-# Scénario d’utilisation - Extraction d’ID de visiteur
+# Cas d’utilisation - Extraction d’identifiants visiteur
 
 Data Warehouse offre une fonctionnalité qui vous permet d’extraire une liste d’identifiants visiteur. Ces identifiants ne sont pas des identifiants de cookie, mais des identifiants que vous capturez dans l’une de vos variables de conversion. Bien qu’il existe d’autres façons d’obtenir ces informations, l’exemple suivant est un raccourci pour générer une requête Data Warehouse.
 
-Supposons, par exemple, que votre entreprise envoie des courriels marketing à des clients et des prospects. Chacun de ces destinataires de messagerie dispose d’un identifiant unique dans votre système de messagerie (par exemple, *`EMAIL Contact ID`*). Vous configurez vos e-mails de sorte que lorsque les contacts reçoivent un e-mail et cliquent sur l’un de ses liens, le visiteur arrive sur votre site web avec un identifiant de campagne et un identifiant de contact E-mail unique. Par exemple, votre lien d’e-mail peut être résolu sur :
+Supposons, par exemple, que votre entreprise envoie des e-mails marketing à des clients et des prospects. Chacun de ces destinataires de messagerie dispose d&#39;un ID unique dans votre système de messagerie (par exemple *`EMAIL Contact ID`*). Vous configurez vos e-mails de sorte que lorsque les contacts reçoivent un e-mail et cliquent sur l’un de ses liens, le visiteur arrive sur votre site web avec un identifiant de campagne et un identifiant de contact E-mail unique. Par exemple, votre lien d’e-mail peut être résolu sur :
 
 ```js
 https://www.example.com/?cid=springmailblast&mid=1363660158

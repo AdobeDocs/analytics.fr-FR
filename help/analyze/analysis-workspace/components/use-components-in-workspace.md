@@ -66,7 +66,7 @@ Pour plus d’informations sur les types de composants que vous pouvez ajouter, 
 1. Faites défiler l’écran jusqu’au composant à ajouter ou recherchez-le, puis faites-le glisser vers un panneau ou une visualisation de votre projet.
 
 1. Vous pouvez éventuellement faire glisser un composant vers la zone de dépôt des segments dans un en-tête de panneau. Ce glisser-déposer définit le composant comme un segment et applique le segment à tout le contenu du panneau.
-Pour plus d’informations sur l’utilisation de la zone de dépôt de segments sur un panneau pour segmenter votre panneau, consultez la section [Zone de dépôt](/help/analyze/analysis-workspace/c-panels/panels.md#drop-zone) de la [Présentation des panneaux](/help/analyze/analysis-workspace/c-panels/panels.md).
+Pour plus d’informations sur l’utilisation de la zone de dépôt de segments sur un panneau pour segmenter votre panneau, consultez la [Zone de dépôt](/help/analyze/analysis-workspace/c-panels/panels.md#drop-zone) dans la [Présentation des panneaux](/help/analyze/analysis-workspace/c-panels/panels.md).
 
 1. Pour des informations plus détaillées, voir les sections suivantes :
 
@@ -80,7 +80,7 @@ Pour plus d’informations sur l’utilisation de la zone de dépôt de segments
 
 ### Ajouter des dimensions à un projet
 
-[Dimensions](/help/components/dimensions/overview.md) sont des variables dans Adobe Analytics qui contiennent généralement des valeurs de chaîne. En revanche, les [mesures](/help/components/calculated-metrics/cm-overview.md) contiennent des valeurs numériques liées à une dimension. Un rapport de base présente des lignes de valeurs de chaîne (dimension) en fonction d’une colonne de valeurs numériques (mesure).
+[Les dimensions](/help/components/dimensions/overview.md) sont des variables dans Adobe Analytics qui contiennent généralement des valeurs de chaîne. En revanche, les [mesures](/help/components/calculated-metrics/cm-overview.md) contiennent des valeurs numériques liées à une dimension. Un rapport de base présente des lignes de valeurs de chaîne (dimension) en fonction d’une colonne de valeurs numériques (mesure).
 
 1. Commencez par ajouter une dimension à votre projet dans Analysis Workspace, comme décrit dans la section [Ajouter des composants à un projet](#add-components-to-a-project).
 
@@ -102,7 +102,7 @@ Les mesures vous permettent de quantifier les points de données dans Analysis W
 
 Pour ajouter une mesure à un projet dans Analysis Workspace :
 
-1. Commencez à ajouter une mesure à votre projet dans Analysis Workspace, comme décrit dans la section [&#x200B; Ajouter des composants à un projet &#x200B;](#add-components-to-a-project).
+1. Commencez à ajouter une mesure à votre projet dans Analysis Workspace, comme décrit dans [Ajouter des composants à un projet](#add-components-to-a-project).
 
 
 
@@ -131,18 +131,18 @@ Vous pouvez utiliser des segments dans Analysis Workspace de l’une des maniè
 
 * Ajout de segments à un panneau
 Lorsque vous ajoutez des segments à un panneau, les segments s’appliquent à tout le contenu du panneau.
-Pour plus d’informations sur l’utilisation de la zone de dépôt de segments sur un panneau pour segmenter votre panneau, consultez la section [Zone de dépôt](/help/analyze/analysis-workspace/c-panels/panels.md#drop-zone) de la [Présentation des panneaux](/help/analyze/analysis-workspace/c-panels/panels.md).
+Pour plus d’informations sur l’utilisation de la zone de dépôt de segments sur un panneau pour segmenter votre panneau, consultez la [Zone de dépôt](/help/analyze/analysis-workspace/c-panels/panels.md#drop-zone) dans la [Présentation des panneaux](/help/analyze/analysis-workspace/c-panels/panels.md).
 
 * Ajout de segments à une visualisation
 Lorsque vous ajoutez des segments à une colonne d’un tableau à structure libre, les segments s’appliquent à tout le contenu de la colonne du tableau. Vous pouvez également ajouter des segments dans le cadre d’une visualisation d’abandon.
 
 * Utilisation de segments dans les composants
-Lorsque vous définissez des composants tels que [mesures calculées](/help/components/calculated-metrics/workflow/c-build-metrics/metrics-with-segments.md), [annotations](/help/analyze/analysis-workspace/components/annotations/create-annotations.md#annotation-builder) ou même [segments](/help/components/segmentation/segmentation-workflow/seg-build.md) vous pouvez utiliser des segments dans le cadre de la définition.
+Lorsque vous définissez des composants tels que [mesures calculées](/help/components/calculated-metrics/workflow/c-build-metrics/metrics-with-segments.md), [annotations](/help/analyze/analysis-workspace/components/annotations/create-annotations.md#annotation-builder) ou même [segments](/help/components/segmentation/segmentation-workflow/seg-build.md), vous pouvez utiliser des segments dans le cadre de la définition.
 
 
 ### Ajouter des périodes à un projet
 
-[Périodes](/help/analyze/analysis-workspace/components/calendar-date-ranges/calendar.md) déterminez la période de création de rapports dans Analysis Workspace. De plus, une plage de données peut être appliquée aux panneaux d’un projet ainsi qu’à certaines visualisations (comme le tableau à structure libre).
+[Les périodes](/help/analyze/analysis-workspace/components/calendar-date-ranges/calendar.md) déterminent la période de création des rapports dans Analysis Workspace. De plus, une plage de données peut être appliquée aux panneaux d’un projet ainsi qu’à certaines visualisations (comme le tableau à structure libre).
 
 Par défaut, chaque panneau comprend une période. Il existe plusieurs façons de mettre à jour une période pour un panneau. Une méthode de mise à jour d’une période pour un panneau dans Analysis Workspace consiste à faire glisser un composant de période depuis le panneau de gauche :
 
@@ -167,7 +167,7 @@ Vous pouvez pointer sur n’importe quel composant pour afficher ![Plus d’info
 Selon votre contrôle d’accès, vous pouvez :
 
 * Accéder à la définition ![Signet](/help/assets/icons/Bookmark.svg) [!UICONTROL Dictionnaire de données] du composant.
-* Accédez au créateur de composants ![Modifier](/help/assets/icons/Edit.svg) à l’emplacement où le composant est défini.
+* Accédez au créateur de composants ![Modifier](/help/assets/icons/Edit.svg) où le composant est défini.
 
 
 

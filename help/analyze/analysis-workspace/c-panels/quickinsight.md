@@ -34,11 +34,9 @@ topic_v2:
     internal-label: Insights
 source-git-commit: ff16e07c7a2b75e9c6cc09e8255a7ea7e4c6f0c8
 workflow-type: tm+mt
-source-wordcount: 1157
+source-wordcount: '1157'
 ht-degree: 90%
-
 ---
-
 # Panneau d’aperçu rapide {#quick-insights-panel}
 
 <!-- markdownlint-disable MD034 -->
@@ -46,7 +44,7 @@ ht-degree: 90%
 >[!CONTEXTUALHELP]
 >id="workspace_quickinsights_button"
 >title="Aperçu rapide"
->abstract="Créez un panneau afin de créer rapidement un tableau à structure libre pour accompagner la visualisation afin d’analyser et d’exposer plus rapidement les informations."
+>abstract="Créez un panneau pour créer rapidement un tableau à structure libre et une visualisation associée afin d’analyser les données et de mettre plus rapidement en évidence les informations."
 
 <!-- markdownlint-enable MD034 -->
 
@@ -63,7 +61,7 @@ _Cet article présente le panneau Quick Insights dans_ ![AdobeAnalytics](/help/a
 Lorsque vous commencez à utiliser [!UICONTROL Analysis Workspace], vous vous demandez peut-être :
 
 * quelles visualisations sont les plus utiles,
-* quelles dimensions et quelles mesures peuvent optimiser les informations,
+* quelles dimensions et quelles mesures peuvent faciliter l’obtention d’informations,
 * où glisser-déposer des éléments,
 * où créer un filtre,
 * etc.
@@ -77,11 +75,11 @@ Pour répondre à ces questions, [!UICONTROL Quick Insights] utilise un algorith
 * de créer correctement un tableau de données et une visualisation correspondante dans [!UICONTROL Analysis Workspace] ;
 * d’apprendre la terminologie et le vocabulaire des éléments et des composants de base d’[!UICONTROL Analysis Workspace] ;
 * d’effectuer des répartitions simples de dimensions, d’ajouter plusieurs mesures ou de comparer facilement des segments dans un [!UICONTROL tableau à structure libre] ;
-* de modifier ou de tester divers types de visualisation pour trouver rapidement et intuitivement l’outil de recherche pour votre analyse.
+* de modifier ou de tester divers types de visualisation pour trouver rapidement et intuitivement le bon outil pour votre analyse.
 
 ## Terminologie clé de base
 
-Voici quelques-uns des termes de base que vous devez connaître. Chaque tableau de données se compose d’au moins deux blocs de création (composants) que vous utilisez pour décrire vos données.
+Voici quelques-uns des termes de base que vous devez connaître. Chaque tableau de données se compose de 2 blocs de construction (composants) ou plus que vous utilisez pour décrire vos données.
 
 | Bloc de construction (composant) | Définition |
 |---|---|
@@ -89,8 +87,8 @@ Voici quelques-uns des termes de base que vous devez connaître. Chaque tableau 
 | **[!UICONTROL Élément de dimension]** | Les éléments de dimension sont des valeurs individuelles d’une dimension. Par exemple, les éléments de dimension pour la dimension Navigateur seraient *Chrome*, *Firefox*, *Edge*, etc. |
 | **[!UICONTROL Mesure]** | Les mesures sont des informations quantitatives sur l’activité des visiteurs, telles que les affichages, les clics publicitaires, les actualisations, la durée moyenne de consultation, les unités, les commandes, le chiffre d’affaires, etc. |
 | **[!UICONTROL Visualisation]** | Workspace offre [une variété de visualisations](/help/analyze/analysis-workspace/visualizations/freeform-analysis-visualizations.md) pour créer des représentations visuelles de vos données. Par exemple, des graphiques en barres, des graphiques en anneau, des histogrammes, des graphiques en courbes, des cartes, des nuages de points, etc. |
-| **[!UICONTROL Répartition des dimensions]** | Une répartition de dimension est un moyen de répartir une dimension en fonction d’autres dimensions. Par exemple, vous pouvez répartir les États américains en fonction des périphériques mobiles pour obtenir le nombre de visites via des périphériques mobiles par État. Vous pouvez également répartir les périphériques mobiles par types de périphériques mobiles, par régions, par campagnes internes, etc. |
-| **[!UICONTROL Segments]** | Les segments vous permettent d’identifier des sous-ensembles de visiteurs selon des caractéristiques ou des interactions Web. Par exemple, vous pouvez créer des filtres [!UICONTROL Visiteur ou visiteuse] basés sur les éléments suivants : <li>Attributs : type de navigateur, appareil, nombre de visites, pays, genre.</li><li>Interactions : campagnes, recherche par mots-clés, moteur de recherche.</li><li>Sorties et entrées : personnes provenant de Facebook, d’une page de destination définie, d’un domaine référent, ou</li><li> Variables personnalisées : champ de formulaire, catégories définies, ID de client. |
+| **[!UICONTROL Répartition des dimensions]** | Une ventilation des dimensions est un moyen de ventiler une dimension en fonction d’autres dimensions. Par exemple, vous pouvezventiler les États américains en fonction des appareils mobiles pour obtenir le nombre de visites via des appareils mobiles par État. Vous pouvez également répartir les appareils mobiles par types d’appareils mobiles, par régions, par campagnes internes, etc. |
+| **[!UICONTROL Segments]** | Les segments vous permettent d’identifier des sous-ensembles de visiteurs selon des caractéristiques ou des interactions Web. Par exemple, vous pouvez créer des filtres [!UICONTROL Visiteur ou visiteuse] basés sur les éléments suivants : <li>Attributs : type de navigateur, appareil, nombre de visites, pays, genre.</li><li>Interactions : campagnes, recherche par mots-clés, moteur de recherche.</li><li>Sorties et entrées : visiteurs et visiteuses provenant de Facebook, d’une page de destination définie, d’un domaine référent, ou</li><li> Variables personnalisées : champ de formulaire, catégories définies, ID de client. |
 
 ## Utilisation
 
@@ -122,7 +120,7 @@ Vous pouvez spécifier les blocs de création de trois manières :
 
 * Glissez et déposez les composants à partir du panneau de gauche.
 * Commencez à saisir du texte dans l’un des champs des blocs de création. Lorsque l’entrée est trouvée, le champ de bloc de création se remplit automatiquement avec les valeurs possibles.
-* Spécifiez une liste déroulante de bloc de création (par exemple **[!UICONTROL Country]** dans **[!UICONTROL Analyze]**) et recherchez dans la liste des valeurs possibles (à l’aide de ![ChevronRight](/help/assets/icons/ChevronRight.svg)) la valeur que vous souhaitez utiliser (par exemple **[!UICONTROL Country code]**).
+* Spécifiez un bloc de création déroulant (par exemple **[!UICONTROL Country]** dans **[!UICONTROL Analyser]**) et recherchez dans la liste des valeurs possibles (à l’aide de ![ChevronRight](/help/assets/icons/ChevronRight.svg)) la valeur que vous souhaitez utiliser (par exemple, **[!UICONTROL Country code]**).
 
 Sélectionnez **[!UICONTROL Effacer]** pour effacer tous les champs de saisie.
 
@@ -169,7 +167,7 @@ Vous recevez un avertissement avant d’effectuer un ajout directement dans le t
 
 ![Avertissement concernant l’option Resynchroniser le créateur.](assets/qibuilder-outofsync.png)
 
-Dans le cas contraire, si la création se fait directement, le tableau se comporte comme un tableau à structure libre traditionnel, sans les fonctionnalités utiles pour les nouveaux utilisateurs et les nouvelles utilisatrices.
+Dans le cas contraire, si la création se fait directement, le tableau se comporte comme un tableau à structure libre traditionnel, mais sans les fonctionnalités utiles pour les nouveaux utilisateurs et les nouvelles utilisatrices.
 
 
 >[!MORELIKETHIS]

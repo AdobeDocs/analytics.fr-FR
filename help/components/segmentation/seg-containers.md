@@ -39,13 +39,13 @@ ht-degree: 96%
 
 Un segment définit des conditions pour filtrer un visiteur en fonction de ses attributs ou de ses interactions avec votre site. Pour définir des conditions dans un segment, définissez des règles pour filtrer les visiteurs en fonction de leurs caractéristiques et/ou de leurs comportements de navigation. Pour ventiler plus en détail les données du visiteur, vous pouvez filtrer selon des visites spécifiques et/ou les hits de pages vues pour chaque visiteur. Le créateur de segments fournit une architecture simple pour créer ces sous-ensembles et appliquer des règles sous la forme de conteneurs imbriqués, hiérarchiques Visiteurs, Visites ou Accès.
 
-L’architecture de conteneur utilisée dans le [créateur de segments](/help/components/segmentation/segmentation-workflow/seg-build.md) définit les éléments suivants :
+L’architecture de conteneur utilisée dans le [créateur de segments](/help/components/segmentation/segmentation-workflow/seg-build.md) définit :
 
-- ![Utilisateur](/help/assets/icons/User.svg) **[!UICONTROL Visiteur]** comme conteneur le plus à l’extérieur, contenant les données principales spécifiques au visiteur pour les visites et les pages vues.
+- ![Utilisateur](/help/assets/icons/User.svg) **[!UICONTROL Visiteur]** en tant que conteneur le plus à l’extérieur, contenant les données principales spécifiques au visiteur pour les visites et les pages vues.
 - ![Visites](/help/assets/icons/Visit.svg) : un conteneur imbriqué **[!UICONTROL Visites]** vous permet de définir des règles pour ventiler les données du visiteur ou de la visiteuse en fonction des visites.
-- ![WebPage](/help/assets/icons/WebPage.svg) un conteneur imbriqué **[!UICONTROL Accès]** vous permet de ventiler les informations sur les visiteurs en fonction de pages vues individuelles.
+- ![PageWeb](/help/assets/icons/WebPage.svg) un conteneur imbriqué **[!UICONTROL Accès]** vous permet de ventiler les informations sur les visiteurs en fonction de pages vues individuelles.
 
-Chaque conteneur permet de créer des rapports sur l’historique d’un visiteur, d’analyser ses interactions par visite ou d’examiner les hits individuels.
+Chaque conteneur permet de créer des rapports sur l’historique d’un visiteur, de ventiler ses interactions par visite ou d’examiner les hits individuels.
 
 <table style="table-layout: fixed; border: none;">
 

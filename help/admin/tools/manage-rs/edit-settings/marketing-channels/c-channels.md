@@ -29,11 +29,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 38cd05960c27b0bec0a713cb833907f4a658013e
 workflow-type: tm+mt
-source-wordcount: 746
+source-wordcount: '746'
 ht-degree: 100%
-
 ---
-
 # Gestion des canaux marketing
 
 >[!NOTE]
@@ -50,8 +48,8 @@ L’ajout de canaux à la page [!UICONTROL Canaux marketing] est indépendant de
 
 Voici quelques consignes concernant la création de canaux :
 
-* Planifiez en dressant la liste de tous vos canaux afin que tous les accès des visiteurs soient classés dans le canal approprié.
-* Incluez les canaux dans les catégories d’accès [internes](/help/admin/tools/manage-rs/edit-settings/marketing-channels/mc-proc-rules.md).
+* Planifiez en dressant la liste de tous vos canaux afin que tous les hits des visiteurs soient classés dans le canal approprié.
+* Incluez les canaux dans les catégories de hits [internes](/help/admin/tools/manage-rs/edit-settings/marketing-channels/mc-proc-rules.md).
 * Incluez un canal fourre-tout « Autres campagnes », à placer après les canaux payants et avant les canaux organiques.
 
 
@@ -72,7 +70,7 @@ Ajoutez des canaux marketing dans le Gestionnaire de canaux marketing.
 1. Cliquez sur **[!UICONTROL Analytics]** > **[!UICONTROL Admin]** > **[!UICONTROL Suites de rapports]**.
 1. Sur la page [!UICONTROL Gestionnaire de Report Suites], sélectionnez une suite de rapports.
 
-   Si vous sélectionnez plusieurs suites de rapports, choisissez un modèle à partir duquel copier les paramètres vers les suites de rapports sélectionnées.
+   Si vous sélectionnez plusieurs suites de rapports, sélectionnez un modèle qui copie les paramètres du modèle vers les suites sélectionnées.
 
    Voir [Appliquer des paramètres d’un modèle de suite de rapports à plusieurs suites de rapports](/help/components/c-marketing-channels/c-getting-started-mchannel.md).
 
@@ -97,13 +95,13 @@ Plusieurs paramètres peuvent être appliqués à chaque canal sur la page [!UIC
 |--- |--- |
 | Activé | Active ou désactive ce canal marketing. |
 | Nom du canal | Nom convivial du canal marketing. |
-| Remplacer le canal Dernière touche | Cette option vous permet d’indiquer si un canal Dernière touche persistant doit être remplacé ou non par le canal sélectionné. Si vous activez cette case à cocher, un canal quelconque (y compris Direct et Interne) remplacera un canal Dernière touche existant. Cela se traduit par l’attribution d’une conversion à un canal qui ne doit peut-être pas bénéficier de crédit. Par exemple, cette option peut garantir que le canal Direct n’a pas reçu de crédit pour la conversion si l’utilisateur provenait précédemment du canal Recherche naturelle. |
+| Remplacer le canal Dernière touche | Cette option vous permet d’indiquer si un canal Dernière touche persistant doit être remplacé ou non par le canal sélectionné. Si vous activez cette case à cocher, un canal quelconque (y compris Direct et Interne) remplacera un canal Dernière touche existant. Cela se traduit par l’attribution d’une conversion à un canal qui ne doit peut-être pas bénéficier de crédit. Par exemple, cette option permet de s’assurer que le canal Direct ne reçoit pas de crédit pour la conversion si l’utilisateur a préalablement été acquis via le canal Référencement naturel. |
 | Répartition de canal | Permet de ventiler un canal en fonction de cette valeur. Vous pouvez ajouter d’éventuelles répartitions (sous-canaux) lors de la création des [classifications de canal marketing](/help/admin/tools/manage-rs/edit-settings/marketing-channels/classifications-mchannel.md). |
-| Type | Indique comment l’utilisateur est parvenu sur votre site. Vous pouvez sélectionner En ligne ou Hors ligne. Utilisez des canaux en ligne pour les visiteurs qui viennent par l’intermédiaire d’un moteur de recherche ou d’une campagne par e-mail. Les canaux hors connexion s’appliquent aux visiteurs qui ont trouvé le site par l’intermédiaire de bons dans les journaux ou de publicités dans des magazines. Les canaux hors connexion incluent habituellement les données importées depuis les Sources de données des rapports. Voir [Sources de données](/help/import/data-sources/overview.md). Voir [Ajout de données hors ligne](/help/components/c-marketing-channels/c-getting-started-mchannel.md). |
+| Type | Indique comment l’utilisateur est parvenu sur votre site. Vous pouvez sélectionner En ligne ou Hors ligne. Utilisez des canaux en ligne pour les visiteurs qui viennent par l’intermédiaire d’un moteur de recherche ou d’une campagne par e-mail. Les canaux hors ligne s’appliquent aux visiteurs qui ont trouvé le site par l’intermédiaire de bons dans des journaux ou de publicités dans des magazines. Les canaux hors ligne comprennent généralement les données importées via des sources de données de reporting. Voir [Sources de données](/help/import/data-sources/overview.md). Voir [Ajout de données hors ligne](/help/components/c-marketing-channels/c-getting-started-mchannel.md). |
 
 ### Bonnes pratiques : le remplacement
 
-Il est recommandé de désélectionner l’option de remplacement de Dernière touche pour les canaux Directs et Internes, afin qu’ils ne puissent pas s’attribuer le crédit d’autres canaux de Dernière touche persistants (ou entre eux-mêmes).
+Il est conseillé de désélectionner l’option Remplacer le canal Dernière touche pour les canaux Direct et Interne, afin qu’ils ne puissent pas s’attribuer le crédit d’autres canaux de dernière touche persistants (ou s’attribuer mutuellement le crédit).
 
 ![](assets/int-channel2.png)
 
@@ -115,6 +113,6 @@ Lors d’une [configuration automatique](/help/components/c-marketing-channels/c
 
 >[!NOTE]
 >
->Adobe conseille de définir le rapport dans une suite de rapports à utiliser comme modèle pour les tests. Le modèle sera ensuite utilisé pour appliquer les ensembles de canaux et de règles globalement à une ou plusieurs suites de rapports de production.
+>Adobe conseille de définir le rapport dans une suite de rapports à utiliser comme modèle pour les tests. Vous pouvez utiliser le modèle pour appliquer globalement des ensembles de canaux et des jeux de règles à une ou plusieurs suites de rapports de production.
 >
 >Voir [Appliquer des paramètres d’un modèle de suite de rapports à plusieurs suites de rapports](/help/components/c-marketing-channels/c-getting-started-mchannel.md).

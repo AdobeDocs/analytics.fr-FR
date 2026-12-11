@@ -28,11 +28,9 @@ topic_v2:
     internal-label: Reporting
 source-git-commit: ff16e07c7a2b75e9c6cc09e8255a7ea7e4c6f0c8
 workflow-type: tm+mt
-source-wordcount: 2614
+source-wordcount: '2614'
 ht-degree: 97%
-
 ---
-
 # Créer une carte de performance mobile {#create-a-mobile-scorecard}
 
 >[!CONTEXTUALHELP]
@@ -42,7 +40,7 @@ ht-degree: 97%
 
 <!-- markdownlint-enable MD034 -->
 
-Les informations suivantes indiquent aux éditeurs et éditrices des données Adobe Analytics comment configurer et présenter des cartes de performance mobiles pour les cadres. Regardez dʼabord la vidéo sur le Créateur de cartes de performance pour les tableaux de bord Adobe Analytics :
+Les informations suivantes indiquent aux responsables de la curation des données Adobe Analytics comment configurer et présenter des cartes de performance mobiles destinées aux cadres dirigeants. Regardez dʼabord la vidéo sur le Créateur de cartes de performance pour les tableaux de bord Adobe Analytics :
 
 
 >[!BEGINSHADEBOX]
@@ -56,7 +54,7 @@ Une carte de performance Adobe Analytics affiche les visualisations de données 
 
 ![Exemple de Fiche d’évaluation](assets/intro_scorecard.png)
 
-En tant que curateur ou curatrice de cette carte de performance, vous pouvez utiliser le créateur de cartes de performance pour configurer les tuiles qui apparaissent sur la carte de performance de votre consommateur ou consommatrice en charge de lʼexécution. Vous pouvez également configurer la manière dont lʼaffichage des détails ou les répartitions sʼajustent lorsque lʼutilisateur appuie sur les mosaïques. L’interface du créateur de cartes de performance est illustrée ci-dessous :
+En tant que responsable de la curation de cette carte de performance, vous pouvez utiliser le créateur de cartes de performance pour configurer les vignettes qui apparaissent sur la carte de performance destinée au cadre dirigeant. Vous pouvez également configurer la manière dont lʼaffichage des détails ou les répartitions sʼajustent lorsque lʼutilisateur appuie sur les mosaïques. L’interface du créateur de cartes de performance est illustrée ci-dessous :
 
 ![Créateur de cartes de performance](assets/scorecard_builder.png)
 
@@ -157,7 +155,7 @@ Voir ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Visualisations]
 >[!ENDSHADEBOX]
 
 
-Les tableaux de bord Analytics offrent quatre visualisations qui vous donnent des informations détaillées sur les mesures et les éléments de dimension. Appliquez une visualisation différente en modifiant le [!UICONTROL type de graphique] des [!UICONTROL propriétés] d’une mosaïque. Sélectionnez simplement la mosaïque de droite, puis modifiez le type de graphique.
+Les tableaux de bord Analytics offrent quatre visualisations qui vous donnent des informations détaillées sur les mesures et les éléments de dimension. Appliquez une visualisation différente en modifiant le [!UICONTROL type de graphique] des [!UICONTROL propriétés] d’une mosaïque. Il vous suffit de sélectionner la vignette appropriée, puis de modifier le type de graphique.
 
 ![Propriétés de la mosaïque](assets/properties.png)
 
@@ -179,7 +177,7 @@ Semblable à un graphique en secteurs, cette visualisation présente les donnée
 
 ### [!UICONTROL Ligne]
 
-Dans la visualisation en ligne, les mesures sont représentées sous la forme d’une ligne afin d’indiquer l’évolution des valeurs dans le temps. Un graphique en lignes affiche les dimensions au fil du temps, mais fonctionne avec n’importe quelle visualisation. Dans cet exemple, vous visualisez la dimension de catégorie de produits.
+Dans la visualisation en ligne, les mesures sont représentées sous la forme d’une ligne afin d’indiquer l’évolution des valeurs dans le temps. Un graphique linéaire affiche les dimensions au fil du temps, mais cela fonctionne avec n’importe quelle visualisation. Dans cet exemple, vous visualisez la dimension de catégorie de produits.
 
 ![Visualisation en ligne](assets/line.png)
 
@@ -194,7 +192,7 @@ Dans cette visualisation, des barres horizontales représentent plusieurs valeur
 
 Si vous souhaitez supprimer [!UICONTROL Non spécifié] des éléments de dimension de vos données, procédez comme suit :
 
-1. Sélectionnez la mosaïque appropriée.
+1. Sélectionnez la vignette appropriée.
 1. Dans le rail de droite, sous **[!UICONTROL Analyses]**, sélectionnez la flèche vers la droite en regard de l’élément de dimension pour lequel vous voulez supprimer les éléments **[!UICONTROL Non spécifiés]**.
 
    ![non spécifié](assets/unspecified.png)
@@ -203,7 +201,7 @@ Si vous souhaitez supprimer [!UICONTROL Non spécifié] des éléments de dimens
 
 ## Afficher et configurer des propriétés dʼune vignette {#tiles}
 
-Lorsque vous cliquez sur une vignette dans le créateur de cartes de performance, le rail de droite affiche les propriétés et les caractéristiques associées à cette vignette et à sa diapositive détaillée. Dans ce rail, vous pouvez fournir un nouveau **titre** pour la vignette ainsi que la configurer en appliquant des segments.
+Lorsque vous cliquez sur une vignette dans le générateur de cartes de performance, le rail de droite affiche les propriétés et les caractéristiques associées à cette vignette et à sa diapositive de détails. Dans ce rail, vous pouvez fournir un nouveau **titre** pour la vignette ainsi que la configurer en appliquant des segments.
 
 ![Vignette Propriétés](assets/properties-tile-new.png)
 
@@ -214,12 +212,12 @@ Si vous cliquez sur les vignettes, une fenêtre pop-up dynamique monte comment l
 Les répartitions affinent votre analyse en répartissant les mesures par éléments de dimension, tels que :
 
 * Mesure Visiteurs uniques ventilée par Plateforme publicitaire (AMO ID)
-* Mesure Visites ventilée par Catégorie de produit (vente au détail)
+* Visites ventilées par catégorie de produits (vente au détail)
 * Mesure Chiffre dʼaffaires total ventilée par Nom de produit
 
 ![Breakdown_view](assets/break_view.png)
 
-Chaque dimension ajoutée à la diapositive détaillée s’affichera dans une liste déroulante dans l’affichage de la diapositive détaillée de l’application. L’utilisateur en charge de l’exécution peut alors choisir parmi les options répertoriées dans la liste déroulante.
+Chaque dimension ajoutée à la diapositive détaillée apparaît dans une liste déroulante dans la vue de cette diapositive dans l’application. L’utilisateur en charge de l’exécution peut alors choisir parmi les options répertoriées dans la liste déroulante.
 
 ## Personnaliser des diapositives détaillées {#customize-detail-slide}
 
@@ -251,7 +249,7 @@ Vous pouvez également modifier la disposition des diapositives en glissant-dép
 
 Vous pouvez ajouter du texte pour fournir des informations significatives sur le contenu des graphiques ou des nuances sur les données.
 
-Pour ajouter du texte à une diapositive détaillée, sélectionnez une disposition qui affiche le symbole `T` ou glissez-déposez le composant Visualisation de texte depuis le rail de gauche. L’éditeur de texte s’ouvre automatiquement lors de l’ajout d’une nouvelle visualisation de texte ou du choix d’une disposition de diapositives avec texte. L’éditeur de texte fournit toutes les options standard pour le formatage de votre texte. Vous pouvez appliquer des styles de texte tels que des paragraphes, des en-têtes et des sous-titres, ainsi qu’appliquer des polices en gras et en italique. Vous pouvez justifier du texte, ajouter des listes à puces ou numérotées et ajouter des liens. Une fois la modification terminée, cliquez sur le bouton Réduire dans le coin supérieur droit de l’éditeur de texte pour le fermer. Pour modifier le texte que vous avez déjà ajouté, cliquez sur l’icône en forme de crayon pour ouvrir à nouveau l’éditeur de texte.
+Pour ajouter du texte à une diapositive détaillée, sélectionnez une disposition qui affiche le symbole `T` ou glissez-déposez le composant Visualisation de texte depuis le rail de gauche. L’éditeur de texte s’ouvre automatiquement lors de l’ajout d’une nouvelle visualisation de texte ou du choix d’une disposition de diapositives avec texte. L’éditeur de texte fournit toutes les options standard pour le formatage de votre texte. Vous pouvez appliquer des styles de texte tels que des paragraphes, des en-têtes et des sous-titres, ainsi qu’appliquer des polices en gras et en italique. Vous pouvez justifier du texte, ajouter des listes à puces ou numérotées et ajouter des liens. Une fois les modifications terminées, sélectionnez le bouton Réduire dans le coin supérieur droit de l’éditeur de texte pour le fermer. Pour modifier le texte que vous avez déjà ajouté, sélectionnez l’icône en forme de crayon pour ouvrir à nouveau l’éditeur de texte.
 
 ![Modifier la disposition des diapositives](assets/add-descriptive-text.png)
 
@@ -265,7 +263,7 @@ De même, si vous souhaitez supprimer un composant appliqué à la totalité de 
 
 Une histoire de données consiste en un ensemble de points de données complémentaires, de contexte commercial et de mesures associées construit autour d’un thème central ou d’une mesure commune.
 
-Si, par exemple, vous cherchez à augmenter votre trafic web, la mesure la plus importante peut être le nombre de visites, suivie par le nombre de nouveaux visiteurs et visiteuses ou de visiteurs et visiteuses uniques. Pour une analyse plus poussée, vous souhaitez certainement consulter ces données réparties par page web ou par type d’appareil d’où le trafic provient. Les histoires de données contées dans les projets des cartes de performance mobiles vous permettent de faire ressortir vos mesures les plus importantes, tout en racontant la logique derrière les mesures grâce à plusieurs diapositives détaillées.
+Par exemple, si vous vous concentrez sur le trafic web, votre mesure la plus importante peut être le nombre de visites, mais vous pouvez aussi vous intéresser aux nouveaux visiteurs et aux visiteurs uniques, et souhaiter ventiler les données par page web ou selon le type d’appareil à l’origine du trafic. Les histoires de données contées dans les projets des cartes de performance mobiles vous permettent de faire ressortir vos mesures les plus importantes, tout en racontant la logique derrière les mesures grâce à plusieurs diapositives détaillées.
 
 
 >[!BEGINSHADEBOX]
@@ -276,10 +274,10 @@ Voir ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Créer des hist
 
 **Pour créer une histoire de données**
 
-Créez votre histoire de données en ajoutant plusieurs diapositives détaillées à une mosaïque.
+Créez votre récit de données en ajoutant plusieurs diapositives de détails à une vignette.
 
 1. Commencez par un projet de carte de performance mobile.
-1. Sélectionnez une mosaïque à partir de laquelle vous souhaitez créer une histoire.
+1. Sélectionnez une vignette à partir de laquelle vous souhaitez créer un récit.
 
    ![Création d’une histoire de données](assets/data-story1.png)
 
@@ -287,7 +285,7 @@ Créez votre histoire de données en ajoutant plusieurs diapositives détaillée
 
 1. Ajoutez des diapositives pour élaborer votre histoire de données. Votre première diapositive est générée par défaut.
 
-   Pour ajouter de nouvelles diapositives, pointez ou cliquez sur une diapositive, puis sélectionnez l’une des options disponibles :
+   Pour ajouter des diapositives, pointez sur une diapositive ou cliquez dessus, puis sélectionnez l’une des options disponibles :
 
    * Appuyez sur le signe [!UICONTROL +] pour créer une diapositive.
 
@@ -306,7 +304,7 @@ Les histoires de données vous permettent de personnaliser chaque élément, afi
 **Pour personnaliser les mosaïques**
 
 1. Appuyez sur une mosaïque. La mosaïque sélectionnée est entourée en bleu et le panneau de droite affiche ses propriétés.
-1. Modifiez le titre, le type de graphique et d’autres options de mosaïque.
+1. Modifiez le titre, le type de graphique et d’autres options de vignette.
 1. Faites glisser un composant sur la mosaïque.
 
    ![Créer un récit des données](assets/data-story3.png)
@@ -322,9 +320,9 @@ Les histoires de données vous permettent de personnaliser chaque élément, afi
 
 **Pour personnaliser des diapositives individuelles**
 
-Vous pouvez modifier la visualisation de diapositives individuelles d’une histoire de données. Vous pouvez, par exemple, remplacer une barre horizontale par un graphique en anneau dans une diapositive. Vous pouvez également modifier la disposition. Consultez la section [Personnaliser les diapositives détaillées](#customize-detail-slide).
+Vous pouvez modifier la visualisation de chaque diapositive d’un récit de données. Vous pouvez, par exemple, remplacer un graphique à barres horizontales par un graphique en anneau pour une diapositive spécifique. Vous pouvez également modifier la disposition. Consultez la section [Personnaliser les diapositives détaillées](#customize-detail-slide).
 
-### Prévisualiser une histoire de données {#preview-data-story}
+### Afficher l’aperçu d’un récit de données {#preview-data-story}
 
 Une fois votre histoire de données créée, appuyez sur le bouton **Prévisualiser** pour afficher votre histoire de données et interagir avec elle comme si vous étiez un utilisateur ou une utilisatrice de l’application. Pour plus d’informations sur la prévisualisation des histoires de données, consultez la section [Prévisualiser une carte de performance](#preview)
 
@@ -342,7 +340,7 @@ Pour naviguer d’avant en arrière, utilisez les flèches de votre clavier ou s
 
 ## Prévisualiser la carte de performance {#preview}
 
-Vous pouvez prévisualiser l’aspect et le fonctionnement de la carte de performance une fois qu’elle sera publiée dans l’application de tableaux de bord Analytics.
+Vous pouvez afficher un aperçu de l’apparence et du fonctionnement de la carte de performance une fois qu’elle sera publiée dans l’application de tableaux de bord Analytics.
 
 1. Cliquez sur **[!UICONTROL Prévisualisation]** dans le coin supérieur droit de l’écran.
 
@@ -352,7 +350,7 @@ Vous pouvez prévisualiser l’aspect et le fonctionnement de la carte de perfor
 
    ![Device_preview](assets/device-preview.png)
 
-1. Pour interagir avec la prévisualisation, vous pouvez :
+1. Pour interagir avec l’aperçu, vous pouvez :
 
    * Cliquer avec le bouton gauche pour simuler l’appui sur l’écran du téléphone.
 
@@ -383,7 +381,7 @@ Pour partager la carte de performance avec un utilisateur ou une utilisatrice en
 
 ![Share_Scorecards](assets/new_share.png)
 
-Après avoir partagé une carte de performance, vos destinataires peuvent y accéder depuis leurs tableaux de bord Analytics. Si, par la suite, vous apportez des modifications à la carte de performance dans le créateur de carte de performance, celles-ci seront mises à jour automatiquement dans la carte de performance que vous avez partagée. Les utilisateurs et utilisatrices en charge de l’exécution pourront accéder aux changements en actualisant la carte de performance sur leur application.
+Une fois que vous avez partagé une carte de performance, vos destinataires peuvent y accéder dans leurs tableaux de bord Analytics. Si, par la suite, vous apportez des modifications à la carte de performance dans le créateur de cartes de performance, celles-ci seront automatiquement mises à jour dans la carte de performance partagée. Les utilisateurs et utilisatrices en charge de l’exécution pourront accéder aux changements en actualisant la carte de performance sur leur application.
 
 Si vous mettez à jour la carte de performance en ajoutant de nouveaux composants, vous voudrez peut-être à nouveau la partager (et cocher lʼoption **[!UICONTROL Partager les composants incorporés]**) afin de vous assurer que vos utilisateurs en charge de lʼexécution ont accès à ces modifications.
 
