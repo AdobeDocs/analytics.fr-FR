@@ -1,6 +1,6 @@
 ---
-description: Migration des utilisateurs du système de gestion des utilisateurs Analytics hérité vers Adobe Admin Console.
-title: Migration de comptes d’utilisateurs Analytics sous la forme d’Adobe ID
+description: Migrez les utilisateurs et utilisatrices du système hérité de gestion des utilisateurs et utilisatrices Analytics vers Adobe Admin Console.
+title: Migration des comptes utilisateurs Analytics vers des Adobe ID
 feature: Admin Tools
 exl-id: 198367a1-8156-4cc3-af8a-d92c61699eda
 role: Admin
@@ -22,18 +22,16 @@ topic_v2:
     internal-label: Administration
 source-git-commit: c2ae876122715b4fa6367326dc23479dd9648021
 workflow-type: tm+mt
-source-wordcount: 405
+source-wordcount: '405'
 ht-degree: 72%
-
 ---
+# Migration des comptes utilisateurs Analytics vers des Adobe ID
 
-# Migration de comptes d’utilisateurs Analytics sous la forme d’Adobe ID
-
-Effectuez la migration des utilisateurs du système de gestion des utilisateurs Analytics hérité vers Adobe Admin Console.
+Migrez les utilisateurs et utilisatrices du système hérité de gestion des utilisateurs et utilisatrices Analytics vers Adobe Admin Console.
 
 >[!NOTE]
 >
->Si un administrateur qui n’est pas connecté à CX Enterprise tente d’accéder à l’outil Migration de l’ID utilisateur, il est redirigé vers la page de connexion CX Enterprise.
+>Si un administrateur qui n’est pas connecté à CX Enterprise tente d’accéder à l’outil Migration de l’ID utilisateur, il est redirigé vers la page de connexion de CX Enterprise.
 
 1. Accédez à **[!UICONTROL Analytics]** > **[!UICONTROL Admin]** > **[!UICONTROL Migration de l’ID utilisateur]**.
 
@@ -76,11 +74,11 @@ Informations sur l’utilisateur décrit les utilisateurs de votre organisation,
 <tbody> 
 <tr> 
    <td colname="col1"> <p>Domaine </p> </td> 
-   <td colname="col2"> <p>Les domaines sont spécifiques aux ID d’e-mail de la base d’utilisateurs Analytics actuelle. Un domaine ne peut être déposé que par une seule organisation et seuls les administrateurs système peuvent déposer un domaine. Pour plus d’informations, voir <a href="https://helpx.adobe.com/fr/enterprise/help/request-access-to-claimed-domain.html"> Demande d’accès à un domaine déposé</a>. </p> </td> 
+   <td colname="col2"> <p>Les domaines sont spécifiques aux ID d’e-mail de la base d’utilisateurs Analytics actuelle. Un domaine ne peut être revendiqué que par une seule organisation et seuls les administrateurs système peuvent déposer un domaine. Pour plus d’informations, voir <a href="https://helpx.adobe.com/fr/enterprise/help/request-access-to-claimed-domain.html"> Demande d’accès à un domaine revendiqué</a>. </p> </td> 
 </tr> 
 <tr> 
-   <td colname="col1"> <p>Domaine déposé </p> </td> 
-   <td colname="col2"> <p>Vous devez être administrateur système pour migrer des utilisateurs sous la forme d’Enterprise ID ou de Federated ID, et déposer un domaine disponible par le biais d’Adobe Admin Console avant d’effectuer la migration. En savoir plus <a href="https://helpx.adobe.com/fr/enterprise/using/identity.html"> ici</a>. </p> <p>Si vous ne souhaitez pas déposer de domaine en Enterprise ID ou Federated ID, passez cette étape et migrez les utilisateurs en Adobe ID. Pour en savoir plus sur les types d’ID, cliquez <a href="https://helpx.adobe.com/fr/enterprise/using/identity.html"> ici</a>. </p> </td> 
+   <td colname="col1"> <p>Domaine revendiqué </p> </td> 
+   <td colname="col2"> <p>Vous devez être administrateur système pour migrer des utilisateurs sous la forme d’Enterprise ID ou de Federated ID, et revendiquer un domaine disponible par le biais d’Adobe Admin Console avant d’effectuer la migration. En savoir plus <a href="https://helpx.adobe.com/fr/enterprise/using/identity.html"> ici</a>. </p> <p>Si vous ne souhaitez pas revendiquer de domaine en Enterprise ID ou Federated ID, passez cette étape et migrez les utilisateurs en Adobe ID. Pour en savoir plus sur les types d’ID, cliquez <a href="https://helpx.adobe.com/fr/enterprise/using/identity.html"> ici</a>. </p> </td> 
 </tr> 
 </tbody> 
 </table>

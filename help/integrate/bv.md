@@ -16,7 +16,7 @@ ht-degree: 1%
 
 # Intégration de Adobe Brand Visibility
 
-[&#128279;](https://experienceleague.adobe.com/fr/docs/llm-optimizer/using/home) est une application IA générative pour l&#39;optimisation du moteur de génération, conçue pour aider les marques à améliorer leur visibilité, leur précision et leur influence dans les environnements de recherche pilotés par l&#39;IA. Brand Visibility fournit des informations sur la présence des marques dans les réponses générées par l’IA, propose des recommandations de contenu prescriptives et automatise les correctifs d’optimisation.
+[Adobe Brand Visibility](https://experienceleague.adobe.com/fr/docs/llm-optimizer/using/home) est une application IA générative pour l’optimisation du moteur de génération, conçue pour aider les marques à améliorer leur visibilité, leur précision et leur influence dans les environnements de recherche pilotés par l’IA. Brand Visibility fournit des informations sur la présence des marques dans les réponses générées par l’IA, propose des recommandations de contenu prescriptives et automatise les correctifs d’optimisation.
 
 L’IA est devenue un canal de découverte essentiel. Les agents de grands modèles linguistiques (LLM), tels que ChatGPT, Claude, Copilot et Perplexity, explorent le contenu de la marque.
 
@@ -34,14 +34,14 @@ L’IA est devenue un canal de découverte essentiel. Les agents de grands modè
 >
 >Dans le cadre de cette intégration, certains traitements temporaires des données de Brand Visibility sont effectués aux États-Unis. Les données sont finalement stockées dans la région désignée comme configurée dans votre contrat Adobe Analytics.
 
-Si vous utilisez Customer Parcours Analytics, une intégration entrante distincte et plus riche reçoit les mêmes données de trafic CDN sous-jacentes dans Customer Journey Analytics via Adobe Experience Platform. Cette intégration est désormais disponible. Voir Intégration de [Brand Visibility à Customer Journey Analytics](https://experienceleague.adobe.com/fr/docs/analytics-platform/using/integrations/bv). Si vous disposez de Customer Journey Analytics, passez d’abord en revue cette intégration, car elle expose plus de champs et prend en charge la jonction des données Brand Visibility avec d’autres jeux de données. L’intégration d’Analytics décrite dans ce guide est conçue pour les clients qui utilisent Adobe Analytics sans avoir accès à ou disposer d’une licence pour Customer Journey Analytics.
+Si vous utilisez Customer Parcours Analytics, une intégration entrante distincte et plus riche reçoit les mêmes données de trafic CDN sous-jacentes dans Customer Journey Analytics via Adobe Experience Platform. Cette intégration est désormais disponible. Consultez la section Intégration de [Brand Visibility à Customer Journey Analytics](https://experienceleague.adobe.com/en/docs/analytics-platform/using/integrations/bv). Si vous disposez de Customer Journey Analytics, passez d’abord en revue cette intégration, car elle expose plus de champs et prend en charge la jonction des données Brand Visibility avec d’autres jeux de données. L’intégration d’Analytics décrite dans ce guide est conçue pour les clients qui utilisent Adobe Analytics sans avoir accès à ou disposer d’une licence pour Customer Journey Analytics.
 
 
 ## Cas d’utilisation
 
 L’intégration entre Adobe Analytics et Brand Visibility peut vous être bénéfique de deux manières :
 
-* **Intégration entrante** : utilisez les données Brand Visibility dans Adobe Analytics pour mesurer le trafic piloté par LLM (robots d&#39;exploration de robots, requêtes RAG, activité d’agent) avec les données web et mobiles existantes. Par exemple, vous pouvez effectuer les opérations suivantes :
+* **Intégration entrante** : utilisez les données Brand Visibility dans Adobe Analytics pour mesurer le trafic piloté par LLM (robots d&#39;exploration de robots, requêtes RAG, activité de l’agent) avec les données web et mobiles existantes. Par exemple, vous pouvez effectuer les opérations suivantes :
 
   * Mesurez le trafic piloté par LLM par la source de l’agent avec les canaux traditionnels.
 
@@ -62,7 +62,7 @@ L’intégration entre Adobe Analytics et Brand Visibility peut vous être bén�
 Cette section décrit les conditions préalables et les étapes de configuration pour l&#39;intégration entrante **Adobe Brand Visibility → Adobe Analytics**.
 
 
-Le connecteur Adobe Analytics entrant est configuré par suite de rapports via le **Gestionnaire de suites de rapports**, comme décrit dans la section 6.
+Le connecteur Adobe Analytics entrant est configuré par suite de rapports via le **Gestionnaire de suites de rapports**, décrit dans la section 6.
 
 >[!PREREQUISITES]
 >
@@ -79,7 +79,7 @@ Le connecteur Adobe Analytics entrant est configuré par suite de rapports via l
 >
 >Le transfert de journal BYOCDN fournit les données de requête CDN côté serveur utilisées pour l’analyse du trafic de l’agent. Les données ne dépendent pas des balises JavaScript exécutées dans un navigateur. Sans le flux de journal CDN requis, le connecteur ne dispose d’aucune donnée de trafic à importer dans votre suite de rapports.
 >
->Voir [Référence du transfert de journal BYOCDN](https://experienceleague.adobe.com/fr/docs/brand-visibility/using/log-forwarding/log-forwarding-overview) pour plus d’informations.
+>Voir [Référence du transfert du journal BYOCDN](https://experienceleague.adobe.com/en/docs/brand-visibility/using/log-forwarding/log-forwarding-overview) pour plus d&#39;informations.
 
 
 >[!IMPORTANT]
@@ -120,7 +120,7 @@ L’ensemble exact de champs disponibles doit être confirmé par rapport à la 
 
 ### Responsabilités
 
-L’installation et la configuration du connecteur entrant s’accompagnent de responsabilités pour [&#128279;](#adobe-managed-responsibilities) et [vous en tant que client](#customer-owned-responsibilities).
+L’installation et la configuration du connecteur entrant s’accompagnent de responsabilités pour [Adobe](#adobe-managed-responsibilities) et [vous en tant que client](#customer-owned-responsibilities).
 
 #### Responsabilités gérées par Adobe
 
@@ -156,20 +156,20 @@ Pour ouvrir les paramètres Adobe Brand Visibility de votre suite de rapports :
 
 1. Connectez-vous à Adobe Analytics.
 1. Accédez à **[!UICONTROL Admin]** > **[!UICONTROL Suites de rapports]**.
-1. Sélectionnez la suite de rapports à laquelle vous souhaitez vous connecter.
-1. Sélectionnez **[!UICONTROL Modifier les paramètres]**.
-1. Dans le menu contextuel, sélectionnez **&#x200B;**.
+1. Select la suite de rapports à laquelle vous souhaitez vous connecter.
+1. Select **[!UICONTROL Modifier les paramètres]**.
+1. Dans le menu contextuel, sélectionnez **[!UICONTROL Adobe Brand Visibility]**.
 
 Pour configurer le connecteur :
 
-1. Sélectionnez **Configurer Adobe Brand Visibility Data Connector**.
+1. Select **Approvisionnement Du Connecteur De Données Adobe Brand Visibility**.
 1. Passez en revue les dimensions et les mesures qui seront ajoutées à cette suite de rapports (répertoriées dans [Fonctionnement](#how-it-works)).
-1. Sous **Sélectionner le site Adobe Brand Visibility**, choisissez le site auquel se connecter à cette suite de rapports. Une fois connecté, le résumé des données du site se synchronise avec cette suite de rapports toutes les heures.
-1. Sélectionnez **Activer**.
+1. Sous **Site Select Adobe Brand Visibility**, choisissez le site auquel vous souhaitez vous connecter à cette suite de rapports. Une fois connecté, le résumé des données du site se synchronise avec cette suite de rapports toutes les heures.
+1. Select **Activer**.
 
    Une fois activées, ces variables ne peuvent pas être supprimées de cette suite de rapports. L’activation du connecteur lance un renvoi de 90 jours, important les 90 derniers jours de données Adobe Brand Visibility dans cette suite de rapports.
 
-   Avant d’activer le connecteur, vérifiez que vous avez terminé les étapes décrites dans [Avant de commencer](#before-you-start). Cela inclut la vérification que les données s’affichent déjà dans votre tableau de bord de trafic Adobe Brand Visibility Agentic.
+   Avant d’activer le connecteur, vérifiez que vous avez terminé les étapes décrites dans [Avant de commencer](#before-you-start), cela inclut la vérification que les données s’affichent déjà dans votre tableau de bord de trafic Adobe Brand Visibility Agentic.
 
 Après avoir activé le connecteur, attendez que le renvoi initial et la première synchronisation horaire se terminent. Confirmez ensuite que les variables réservées mentionnées dans [Fonctionnement](#how-it-works) sont renseignées dans votre suite de rapports. voir la section 8, étape 3).
 
@@ -181,10 +181,10 @@ Après avoir activé le connecteur, attendez que le renvoi initial et la premiè
 
 Pour désactiver le connecteur :
 
-1. Accédez à **Admin → Report Suites → Edit Settings → Adobe Brand Visibility**.
-1. Sélectionnez **Déconfigurer le connecteur de données Adobe Brand Visibility**.
+1. Accédez à **Admin → Suites de rapports → Modifier les paramètres → Adobe Brand Visibility**.
+1. Select **Déprovisionner le connecteur de données Adobe Brand Visibility**.
 1. Vérifiez que le site Adobe Brand Visibility répertorié est celui que vous avez l’intention de déconnecter.
-1. Sélectionnez **Désactiver**.
+1. Select **Désactiver**.
 1. Confirmez l’avertissement.
 
 Si vous souhaitez uniquement suspendre temporairement la création de rapports, ne désactivez pas le connecteur. Contactez votre équipe de compte Adobe pour discuter des options permettant de suspendre la création de rapports avant de les désactiver.
@@ -217,11 +217,11 @@ La procédure de vérification comprend les étapes suivantes :
 1. Confirmer les données dans les rapports :
 
    1. Ouvrez Analysis Workspace (ou votre workflow de création de rapports standard) par rapport à la suite de rapports connectée.
-   1. Créez un tableau ou une visualisation à l’aide de la mesure **Demandes** répartie par **Type de robot**.
+   1. Créez un tableau ou une visualisation à l’aide de la mesure **Demandes** ventilée par **type de robot**.
    1. Le volume Confirmer la demande s’affiche pour une période récente.
-   1. Confirmez que les dimensions **URL**, **Agent utilisateur**, **Statut** et **Référent** renvoient les valeurs attendues.
+   1. Confirmez les valeurs attendues des dimensions **URL**, **Agent utilisateur**, **Statut** et **Référent**.
 
-   L’heure exacte de l’affichage des données dépend du planning de renvoi et de synchronisation décrit dans la section [&#x200B; Activer le connecteur &#x200B;](#enable-the-connector).
+   L’heure exacte requise pour que les données apparaissent dépend du planning de renvoi et de synchronisation décrit dans [Activer le connecteur](#enable-the-connector).
 
 
 
@@ -233,27 +233,27 @@ Consultez les problèmes suivants et comment résoudre ces problèmes.
 |---|---|
 | Le connecteur ne s’active pas ou la liste des sites est vide. | Vérifiez si :<ul><li>L’intégration de Adobe Brand Visibility est terminée pour le site.</li><li>Le transfert du journal BYOCDN est configuré et confirmé pour le site.</li><li>Vous travaillez dans la bonne suite de rapports.</li></ul> |
 | Le connecteur est activé mais aucune donnée n’apparaît. | Vérifiez si : <ul><li>Les données sont visibles dans le tableau de bord Trafic agent pour le site connecté (si ce n’est pas le cas, le problème est en amont d’Analytics).</li><li>Un délai suffisant s’est écoulé pour le renvoi initial de 90 jours et au moins une synchronisation horaire.</li><li>- La période sélectionnée dans votre rapport comprend une période postérieure à l’activation du connecteur.</li></ul> |
-| Les données semblent incomplètes ou inattendues. | Vérifiez si : <ul><li>La suite de rapports ne devrait pas non plus recevoir de données pour un site de Visibilité des marques de données différent (chaque suite de rapports se connecte à un site exactement).</li><li>Vous lisez la mesure **Demandes** plutôt que de compter les lignes ou les accès à un autre endroit de la suite de rapports.</li><li>Les dimensions que vous consultez correspondent à la liste de la section 4 ; les evars ou événements non liés dans la même suite de rapports ne font pas partie de cette intégration.</li></ul> |
+| Les données semblent incomplètes ou inattendues. | Vérifiez si : <ul><li>La suite de rapports ne devrait pas non plus recevoir de données pour un site de Visibilité des marques de données différent (chaque suite de rapports se connecte à un site exactement).</li><li>Vous lisez la mesure **Demandes** au lieu de compter les lignes ou les accès à un autre endroit de la suite de rapports.</li><li>Les dimensions que vous consultez correspondent à la liste de la section 4 ; les evars ou événements non liés dans la même suite de rapports ne font pas partie de cette intégration.</li></ul> |
 
 >[!MORELIKETHIS]
 >
->[Référence d&#39;intégration Visibilité des marques/LLMO](https://experienceleague.adobe.com/fr/docs/analytics-platform/using/integrations/bv)
->[Référence du transfert du journal BYOCDN](https://experienceleague.adobe.com/fr/docs/brand-visibility/using/log-forwarding/log-forwarding-overview)
+>[Référence d&#39;intégration Visibilité des marques/LLMO](https://experienceleague.adobe.com/en/docs/analytics-platform/using/integrations/bv)
+>[Référence du transfert du journal BYOCDN](https://experienceleague.adobe.com/en/docs/brand-visibility/using/log-forwarding/log-forwarding-overview)
 
 ## Notes de rédaction pour les documents (à ne pas publier)
 
 Cette section est destinée à un examen interne et doit être supprimée avant publication.
 
-- **Source de vérité utilisée :** les noms de champ, la liste de variables réservées et le workflow Gestionnaire de suites de rapports proviennent de [AN-468884](https://jira.corp.adobe.com/browse/AN-468884) (David Wardell, statut Nouveau à partir du 2026-08-28), qui est plus à jour et plus spécifique que la demande de documentation d’origine [AN-449989](https://jira.corp.adobe.com/browse/AN-449989) (Rob In der Maur, statut Nouveau). La copie de page pour les écrans de provisionnement/déprovisionnement incorpore les affinements du libellé de l&#39;examen interne 2026-08-28 (`2026-08-28-an468884-abv-report-suite-ui-review.md`), qui a remplacé l&#39;abréviation « ABV » du ticket brut par « Adobe Brand Visibility » dans le texte destiné aux clients.
-- **Incohérence de l’ensemble de champs à réconcilier avant la publication :** la liste des dimensions d’origine d’AN-449989 était Hôte, URL/Chemin de page, Fournisseur de réseau CDN, Agent utilisateur et Type de robot LLM, avec une seule mesure Nombre de requêtes agents. La liste réelle de variables réservées d’AN-468884 est URL, type de robot, agent utilisateur, statut et référent, avec un seul événement Requests. L’hôte et le fournisseur de réseau CDN ne sont pas présents en tant que variables réservées distinctes dans AN-468884 ; le statut est nouveau. Ce brouillon suit AN-468884 comme faisant autorité selon le ticket fra, mais les deux doivent être réconciliés avec Aaron Kern / David Wardell avant que cela ne soit finalisé, car les noms de champ que les clients voient peuvent ne pas correspondre à ce que les équipes de compte ont décrit à l’aide de l’ancien langage AN-449989.
-- **Pas encore confirmé, ne pas indiquer comme fait dans la version publiée :**
+- **Source de vérité utilisée :** les noms de champ, la liste de variables réservées et le workflow Gestionnaire de suites de rapports proviennent de [AN-468884](https://jira.corp.adobe.com/browse/AN-468884) (David Wardell, statut Nouveau à compter du 2026-08-28), qui est plus à jour et plus spécifique que la demande de documentation d’origine [AN-449989](https://jira.corp.adobe.com/browse/AN-449989) (Rob In der Maur, statut Nouveau). La copie de page pour les écrans de provisionnement/déprovisionnement incorpore les affinements du libellé de la révision interne 2026-08-28 (`2026-08-28-an468884-abv-report-suite-ui-review.md`), qui a remplacé l&#39;abréviation « ABV » du ticket brut par « Adobe Brand Visibility » dans le texte destiné aux clients.
+- **Incohérence de l’ensemble de champs à réconcilier avant la publication :** La liste de dimensions d’origine d’AN-449989 était Hôte, URL/Chemin de page, Fournisseur de réseau CDN, Agent utilisateur et Type de robot LLM, avec une seule mesure Nombre de requêtes agents. La liste réelle de variables réservées d’AN-468884 est URL, type de robot, agent utilisateur, statut et référent, avec un seul événement Requests. L’hôte et le fournisseur de réseau CDN ne sont pas présents en tant que variables réservées distinctes dans AN-468884 ; le statut est nouveau. Ce brouillon suit AN-468884 comme faisant autorité selon le ticket fra, mais les deux doivent être réconciliés avec Aaron Kern / David Wardell avant que cela ne soit finalisé, car les noms de champ que les clients voient peuvent ne pas correspondre à ce que les équipes de compte ont décrit à l’aide de l’ancien langage AN-449989.
+- **Pas encore confirmé, ne l&#39;indiquez pas comme fait dans la version publiée :**
   - Date GA exacte. AN-431416 est compatible avec FixVersion H2 2026 (fenêtre de publication 2026-11-30) et possède le statut Exécuter à compter de 2026-09-01 ; AN-468884 (implémentation de la variable réservée) et AN-449989 (ce document) sont toujours nouveaux. Ne publiez pas tant que vous n’avez pas envoyé d’e-mail.
   - Indique si le type d’attribution/le type d’expiration sont entièrement supprimés sur les evars réservées en production. La révision 2026-08-28 a signalé qu’une suite de rapports de test affiche actuellement ces evars avec une affectation définie sur « Le dernier », qui peut être une valeur par défaut qui doit être effacée plutôt qu’un comportement final confirmé.
   - Le point d’entrée de l’API LLMO pour répertorier les sites ABV par organisation IMS (renseigne la liste déroulante de sélection de site) et l’API deprovision/disable étaient toujours en attente de la part de Joe Bass au moment du commentaire du ticket 2026-08-26.
-  - Comparaison exacte entre le nombre de champs CJA. Le CJA des revendications de ticket d&#39;origine d&#39;AN-449989 a « 9 dimensions supplémentaires » et « 5 mesures supplémentaires », mais plusieurs d&#39;entre elles (compartiment de session LLM, nombre de sessions uniques LLM, nombre de doublons de demandes LLM) n&#39;ont pas été confirmées comme existant dans le groupe de champs `cdn-requests-summary` fourni au moment de la révision 2026-06-18. Pour cette raison, ce projet évite intentionnellement de citer des nombres spécifiques dans la comparaison CJA.
+  - Comparaison exacte entre le nombre de champs CJA. Le CJA des revendications de ticket d’origine d’AN-449989 comporte « 9 dimensions supplémentaires » et « 5 mesures supplémentaires », mais il n’a pas été confirmé que plusieurs d’entre elles (compartiment de session LLM, nombre de sessions uniques LLM, nombre de doublons de demandes LLM) existaient dans le groupe de champs `cdn-requests-summary` diffusé lors de la révision 2026-06-18. Pour cette raison, ce projet évite intentionnellement de citer des nombres spécifiques dans la comparaison CJA.
   - La cadence de synchronisation pour ce chemin d’accès AA est indiquée ici de manière horaire, en fonction de la langue du ticket d’AN-468884 (« exécuter des synchronisations horaires » / « processus de synchronisation horaire »). Cela n’a pas été validé indépendamment du comportement des sources de données AA de production tel que le rythme de CJA était.
 
 
 ## Intégration sortante
 
-Ce guide ne couvre que l’intégration de la Visibilité des marques entrante, qui ajoute des données de trafic de robots et d’agents automatisés à une suite de rapports Analytics. La documentation d’intégration publiée décrit également une direction sortante, dans laquelle les données de performances Analytics sont mises à la disposition de Brand Visibility dans le produit Brand Visibility. Cette orientation n&#39;entre pas dans le cadre du présent guide. Consultez la documentation de la Visibilité des marques [&#128279;](https://experienceleague.adobe.com/fr/docs/brand-visibility/using/resources/adobe-analytics-integration) pour plus d&#39;informations sur l&#39;intégration sortante.
+Ce guide ne couvre que l’intégration de la Visibilité des marques entrante, qui ajoute des données de trafic de robots et d’agents automatisés à une suite de rapports Analytics. La documentation d’intégration publiée décrit également une direction sortante, dans laquelle les données de performances Analytics sont mises à la disposition de Brand Visibility dans le produit Brand Visibility. Cette orientation n&#39;entre pas dans le cadre du présent guide. Consultez la [documentation de Brand Visibility](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/adobe-analytics-integration) pour plus d’informations sur l’intégration sortante.

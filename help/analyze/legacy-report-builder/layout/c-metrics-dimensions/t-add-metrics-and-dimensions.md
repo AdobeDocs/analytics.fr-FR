@@ -23,21 +23,19 @@ role_v2:
     internal-label: Admin
 source-git-commit: ff16e07c7a2b75e9c6cc09e8255a7ea7e4c6f0c8
 workflow-type: tm+mt
-source-wordcount: 580
+source-wordcount: '580'
 ht-degree: 36%
-
 ---
-
 # Ajout de mesures et de dimensions
 
 {{legacy-arb}}
 
-Procédure d’ajout de mesures et de dimensions à une requête.
+Procédure d’ajout de mesures et de dimensions à une demande
 
-1. Utilisez le formulaire [!UICONTROL Assistant Requête : étape 1] pour [Créer la requête de données](/help/analyze/legacy-report-builder/data-requests/data-requests.md) puis cliquez sur **[!UICONTROL Suivant]**.
-1. Dans le formulaire [!UICONTROL Assistant Requête : étape 2], double-cliquez sur les mesures ou faites-les glisser à l’emplacement souhaité.
+1. Utilisez l’Assistant Requête [!UICONTROL Formulaire de l’étape 1] pour [créer la requête de données](/help/analyze/legacy-report-builder/data-requests/data-requests.md), puis cliquez sur **[!UICONTROL Suivant]**.
+1. Dans l’Assistant [!UICONTROL Requête : formulaire de l’étape 2], double-cliquez sur les mesures ou faites-les glisser à l’emplacement souhaité.
 
-   ![Capture d’écran affichant l’Assistant Requête : étape 2 avec une flèche pointant de la liste des mesures vers la section de page vue souhaitée.](assets/adding_metrics.png)
+   ![Capture d&#39;écran montrant l&#39;Assistant Requête : étape 2 avec une flèche pointant de la liste des mesures vers la section de page vue souhaitée.](assets/adding_metrics.png)
 
    Les mesures que vous ajoutez ne sont pas supprimées de l’onglet [!UICONTROL Valeurs de mesure], car vous pouvez les afficher plusieurs fois dans une requête. Vous pouvez, par exemple, afficher le sous-total de la mesure en plus de chaque valeur. Cependant, la liste des mesures disponibles est modifiée chaque fois que vous ajoutez ou supprimez une dimension.
 
@@ -52,7 +50,7 @@ Procédure d’ajout de mesures et de dimensions à une requête.
 Tenez compte des instructions suivantes lorsque vous ajoutez des mesures et des dimensions.
 
 * Lorsque vous saisissez un terme de recherche, la liste est automatiquement mise à jour afin d’afficher les mesures dont les libellés correspondent au terme de recherche.
-* La correspondance ne respecte pas la casse et équivaut à une recherche *contient*.
+* La correspondance ne respecte pas la casse et équivaut à une recherche *contains*.
 * Recherches de mots entiers et autres indicateurs de recherche spéciaux (commence par, se termine par, ET, OU, etc.) ne sont pas pris en charge.
 
 Le terme de recherche est effacé si vous quittez l’Assistant Requête lorsque vous cliquez sur [!UICONTROL Terminer] ou [!UICONTROL Annuler], revenez à l’étape 1 de l’Assistant Requête ou modifiez la catégorie de mesure.
@@ -65,7 +63,7 @@ Le terme de recherche n’est pas effacé :
 * Lorsque vous appelez d’autres sous-formulaires (modaux ou non) qui, à la sortie, reviennent à l’étape 2 de l’Assistant Requête. Exemple de ces formulaires :
 
   * Formulaires de filtre de dimension
-  * Formulaires de mise en forme de la plage de sortie
+  * Formulaires de mise en forme de la période
   * Formulaire d’options de format
   * Formulaire Ajouter un texte en préfixe/suffixe
   * Formulaire d’emplacement de la plage de sortie
@@ -79,7 +77,7 @@ Pour trier une demande par mesure
 1. Cliquez sur le libellé de la mesure.
 1. Ajoutez des dimensions. Ajoutez des dimensions de la même manière que vous ajoutez des mesures. Voir les étapes 1 et 2 ci-dessus.
 
-   Dans l’onglet [!UICONTROL Dimensions], le système affiche les dimensions qui répartissent ou constituent une classification de tout rapport de base que vous sélectionnez dans [!UICONTROL Assistant Requête : étape 1] et dans la configuration de la suite de rapports. Lorsque vous déposez une dimension dans les grilles de mise en page, elle est supprimée de l’arborescence et la liste des dimensions restantes est recalculée.
+   Dans l’onglet [!UICONTROL Dimensions], le système affiche les dimensions qui répartissent ou constituent une classification de tout rapport de base que vous sélectionnez dans l’[!UICONTROL Assistant Requête : étape 1], ainsi que dans la configuration de la suite de rapports. Lorsque vous déposez une dimension dans les grilles de mise en page, elle est supprimée de l’arborescence et la liste des dimensions restantes est recalculée.
 
    La dimension [!UICONTROL Date] est ajoutée automatiquement. Les dimensions de date disponibles varient en fonction de la granularité sélectionnée dans le formulaire [!UICONTROL Assistant Requête : Étape 1]. Les valeurs valides sont :
 

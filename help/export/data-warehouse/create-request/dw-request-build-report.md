@@ -17,11 +17,9 @@ role_v2:
     internal-label: Admin
 source-git-commit: d4db20e3498d54162806b3fdef0b34f45c93a6ff
 workflow-type: tm+mt
-source-wordcount: 251
+source-wordcount: '251'
 ht-degree: 39%
-
 ---
-
 # Création d’un rapport pour une requête Data Warehouse
 
 Plusieurs options de configuration sont disponibles lors de la création d’une requête Data Warehouse. Les informations suivantes décrivent comment créer un rapport pour la requête.
@@ -46,7 +44,7 @@ Pour créer un rapport pour une requête Data Warehouse :
 
 1. Faites glisser des segments, des mesures et des dimensions dans le créateur. Le rapport que vous créez détermine les données incluses dans la requête Data Warehouse.
 
-   Pour connaître les dimensions et mesures disponibles dans une demande, voir [&#x200B; Prise en charge des composants dans Data Warehouse](/help/export/data-warehouse/component-support.md).
+   Pour connaître les dimensions et mesures disponibles dans une demande, consultez [Prise en charge des composants dans Data Warehouse](/help/export/data-warehouse/component-support.md).
 
 1. Continuez à configurer votre requête Data Warehouse dans l’onglet [!UICONTROL **Destination du rapport**]. Pour plus d’informations, voir [Configuration d’une destination de rapport pour une requête Data Warehouse](/help/export/data-warehouse/create-request/dw-request-report-destinations.md).
 

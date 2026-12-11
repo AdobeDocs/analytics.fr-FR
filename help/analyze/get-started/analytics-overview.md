@@ -1,5 +1,5 @@
 ---
-description: Vue d’ensemble des informations générales sur Adobe Analytics, notamment sur l’interface d’Analytics, ainsi que sur la prise en main destinées aux administrateurs et administratrices, aux analystes, aux utilisateurs et utilisatrices et aux développeurs et développeuses.
+description: Vue d’ensemble d’Adobe Analytics, notamment de l’interface d’Analytics, ainsi que des informations de prise en main destinées aux administrateurs, analystes, utilisateurs et développeurs.
 short-description: Découvrez les fonctionnalités clés, les cas d’utilisation courants et les premières étapes pour les analystes, les utilisateurs et utilisatrices et les administrateurs et administratrices.
 title: Vue d’ensemble d’Adobe Analytics
 feature: Analytics Basics
@@ -44,14 +44,12 @@ topic_v2:
     internal-label: Insights
 source-git-commit: ff16e07c7a2b75e9c6cc09e8255a7ea7e4c6f0c8
 workflow-type: tm+mt
-source-wordcount: 471
+source-wordcount: '471'
 ht-degree: 100%
-
 ---
-
 # Vue d’ensemble d’Adobe Analytics
 
-Adobe Analytics permet aux organisations de collecter des données et d’obtenir des informations exploitables à partir de n’importe quelle interaction numérique avec un client ou une cliente. Grâce à une analyse approfondie, à des rapports polyvalents et à des renseignements prédictifs, les organisations disposent des bases intelligentes dont elles ont besoin pour créer une meilleure expérience pour leur clientèle.
+Adobe Analytics permet aux organisations de rassembler des données et d’obtenir des informations exploitables à partir de n’importe quelle interaction client numérique. Grâce à des analyses approfondies, à des rapports polyvalents et à une intelligence prédictive, les organisations disposent des informations dont elles ont besoin pour créer de meilleures expériences pour leurs clients.
 
 ## Prise en main d’Adobe Analytics
 
@@ -83,7 +81,7 @@ Pour plus d’informations sur l’outil à utiliser, voir la section [Quel outi
 
 ## Aller plus loin avec Customer Journey Analytics
 
-Customer Journey Analytics est la solution d’analyse nouvelle génération d’Adobe qui vous permet d’utiliser toute la puissance d’Analysis Workspace avec les données d’Adobe Experience Platform. Elle permet de ventiler, de filtrer, d’interroger et de visualiser des données sur plusieurs années, en conjonction avec la capacité de Platform à contenir toutes sortes de schémas et types de données.
+Customer Journey Analytics est la solution d’analytics de nouvelle génération d’Adobe qui vous permet d’exploiter toute la puissance d’Analysis Workspace avec les données issues d’Adobe Experience Platform. Elle permet de ventiler, de filtrer, d’interroger et de visualiser des données sur plusieurs années, en conjonction avec la capacité de Platform à contenir toutes sortes de schémas et types de données.
 
 Voici quelques avantages de Customer Journey Analytics par rapport à Adobe Analytics :
 

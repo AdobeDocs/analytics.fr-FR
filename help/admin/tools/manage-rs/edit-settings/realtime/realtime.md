@@ -44,7 +44,7 @@ Affiche le trafic des pages web et classe les pages vues en temps réel. Fournit
 
 Pour afficher le rapport en temps réel, accédez à :
 
-**&#x200B;**&#x200B;> **[!UICONTROL Rapports]** > **[!UICONTROL Engagement]** > **[!UICONTROL Temps réel]**.
+**[!UICONTROL Workspace]** > **[!UICONTROL Rapports]** > **[!UICONTROL Engagement]** > **[!UICONTROL Temps Réel]**.
 
 Le rapport Temps réel répond aux questions suivantes : qu’est-ce qui est tendance sur mon site et pourquoi ? Il vous permet, en tant que responsable marketing, de réagir rapidement et de gérer de manière active les performances de vos contenus et campagnes marketing. Les données en temps réel sont reportées en moins de deux minutes et se mettent automatiquement à jour minute par minute.
 
@@ -56,7 +56,7 @@ Deux des scénarios les plus fréquents concernent des éditeurs qui aimeraient 
 
 En tant qu’administrateur, vous pouvez :
 
-* Créer jusqu’à trois rapports en temps réel par suite de rapports, en utilisant les dimensions ou classifications et mesures existantes. Utilisez les dimensions secondaires pour établir une corrélation avec (ou répartir) la dimension primaire.
+* Créer jusqu’à trois rapports en temps réel par suite de rapports, en utilisant les dimensions ou classifications et mesures existantes. Utilisez les dimensions secondaires pour établir une corrélation avec (ou ventiler) la dimension primaire.
 * Ajouter trois dimensions (ou classifications) par rapport (une principale et deux secondaires), en sus d’une mesure à l’échelle du site.
 * Utiliser tout événement personnalisé, événement de panier ou instance.
 * Afficher jusqu’à 2 heures de données historiques de temps réel et modifier ce paramètre :
@@ -68,7 +68,7 @@ En tant qu’administrateur, vous pouvez :
 
 * Comparer par exemple les valeurs de la semaine dernière à celles de l’année dernière (ainsi qu’au total d’aujourd’hui).
 
-N’oubliez pas que les eVars (mesures de conversion) ne sont pas prises en charge, puisqu’il n’y a aucun concept de permanence. Même si vous pouvez sélectionner des mesures de conversion, elles fonctionnent uniquement si elles sont définies sur la même page que la ou les dimensions. Pour plus d’informations, voir le message d’avertissement capturé dans [Configuration de rapports en temps réel](/help/admin/tools/manage-rs/edit-settings/realtime/t-realtime-admin.md).
+N’oubliez pas que les eVars (mesures de conversion) ne sont pas prises en charge, puisqu’il n’y a aucun concept de permanence. Même si vous pouvez sélectionner des mesures de conversion, elles fonctionnent uniquement si elles sont définies sur la même page que la ou les dimensions. Pour plus d&#39;informations, consultez le message d&#39;avertissement capturé dans [Configuration de rapports en temps réel](/help/admin/tools/manage-rs/edit-settings/realtime/t-realtime-admin.md).
 
 Seuls les administrateurs ou les utilisateurs des groupes d’autorisations Accès à tous les rapports et Création de rapports avancés peuvent configurer et afficher les rapports Temps réel. Toutefois, cette fonction respecte les autorisations. Si, par exemple, vous n’avez pas les droits permettant de consulter le revenu, vous ne pourrez pas consulter un rapport en temps réel qui inclut les données de revenu.
 
