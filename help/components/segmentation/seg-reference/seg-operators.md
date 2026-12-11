@@ -22,10 +22,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a50beeb0aa51cf9f4baf212566947c14029ce8e
+source-git-commit: 8dce245353a4eb225fcfab4e10bbb48ff68d77af
 workflow-type: tm+mt
-source-wordcount: '1213'
-ht-degree: 38%
+source-wordcount: '1387'
+ht-degree: 33%
 ---
 # Opérateurs de comparaison pour les segments
 
@@ -49,6 +49,18 @@ Par exemple, vous avez un nom de page appelé *Mon produit cool*.
 
 * Le nom de la page **[!UICONTROL Nom de la page]** **[!UICONTROL correspond]** `* product` au nom de la page ci-dessus.
 * Cependant, la règle **[!UICONTROL Nom de page]** **[!UICONTROL correspond]** `My \* product` uniquement au nom de page *Mon* Produit*.
+
+## Espaces dans les valeurs de segment {#spaces}
+
+{{release-limited-testing-section}}
+
+Les segments traitent les espaces comme faisant partie de la valeur saisie. Cela inclut les espaces au début, au milieu ou à la fin d’une valeur.
+
+* **Espaces au début ou à la fin d&#39;une valeur** : un espace au début ou à la fin d&#39;une valeur change ce à quoi la valeur correspond. Supposons, par exemple, que votre dimension ID d’application inclue les valeurs `MyApp 1.4.2` et `MyApp 2.21.0` et que vous souhaitiez exclure toutes les versions de la version 1 :
+  * **[!UICONTROL L’ID d’application]** **[!UICONTROL ne contient pas]** ` 1.` (un espace suivi de `1.`) exclut `MyApp 1.4.2` mais conserve `MyApp 2.21.0`.
+  * **[!UICONTROL L’ID d’application]** **[!UICONTROL ne contient pas]** `1.` (sans l’espace) exclut les deux valeurs, car `2.21.0` contient également `1.`.
+* **Espaces entre les mots** : l’opérateur **[!UICONTROL contains]** évalue toute la valeur, y compris les espaces entre les mots. Par exemple, **[!UICONTROL Nom de page]** **[!UICONTROL contient]** `post office` correspondances *Heures de bureau de poste*, mais pas *Publier un commentaire* ni *Emplacements de bureau*. Pour faire correspondre des éléments qui contiennent l&#39;un des mots, utilisez **[!UICONTROL contient l&#39;un des mots]**.
+* **Valeurs contenant uniquement des espaces** : une valeur composée uniquement d’espaces est évaluée comme toute autre valeur. Par exemple, **[!UICONTROL Nom de page]** **[!UICONTROL contient]** un seul espace correspond à tout nom de page contenant un espace.
 
 ## Opérateurs standard
 
@@ -98,6 +110,6 @@ Vous pouvez créer un segment basé sur un nombre d’éléments distincts au se
 
 >[!BEGINSHADEBOX]
 
-Voir ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Comptages de dimensions distincts](https://experienceleague.adobe.com/fr/docs/analytics-learn/tutorials/components/segmentation/segmentation-on-distinct-dimension-counts){target="_blank"} pour une vidéo de démonstration.
+Voir ![VideoCheckedOut](/help/assets/icons/VideoCheckedOut.svg) [Comptages de dimensions distincts](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/components/segmentation/segmentation-on-distinct-dimension-counts){target="_blank"} pour une vidéo de démonstration.
 
 >[!ENDSHADEBOX]
