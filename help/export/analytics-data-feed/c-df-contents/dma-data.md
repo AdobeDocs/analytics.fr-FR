@@ -63,7 +63,7 @@ Entamez ce processus bien avant le 31 mars 2027 afin d&#39;éviter une interrupt
 
 ### Étape 3 : confirmer votre licence Nielsen avec Adobe
 
-Une fois votre accord avec Nielsen en place, [contactez l’assistance clientèle](https://experienceleague.adobe.com/?support-solution=Analytics?lang=fr#support). Adobe peut ensuite activer les données DMA pour votre organisation.
+Une fois votre accord avec Nielsen en place, [contactez l’assistance clientèle](https://experienceleague.adobe.com/fr?support-solution=Analytics?lang=fr#support). Adobe peut ensuite activer les données DMA pour votre organisation.
 
 Une fois que les données DMA sont activées, les colonnes `geo_dma` et `m_geo_dma` continuent à être renseignées dans les fichiers de flux de données nouvellement diffusés.
 
