@@ -3,16 +3,14 @@ product: analytics
 audience: end-user
 user-guide-title: Guide d’exportation Analytics
 breadcrumb-title: Guide d’exportation
-user-guide-description: Découvrez comment utiliser les flux de données et Data Warehouse pour récupérer la sortie des données.
-source-git-commit: d4db20e3498d54162806b3fdef0b34f45c93a6ff
+user-guide-description: Découvrez comment utiliser les flux de données et Data Warehouse pour récupérer les données exportées.
+source-git-commit: 72093fe6b4d3fb12e5fcfe689f6dc3011bf5087b
 workflow-type: tm+mt
-source-wordcount: '271'
+source-wordcount: '273'
 ht-degree: 94%
-
 ---
 
-
-# Guide d’export dʼAdobe Analytics {#export}
+# Guide d’exportation dʼAdobe Analytics {#export}
 
 + [Guide d’export d’Analytics](home.md)
 + [Notes de mise à jour d’Analytics](https://experienceleague.adobe.com/fr/docs/analytics/release-notes/latest)
@@ -22,7 +20,7 @@ ht-degree: 94%
   + [Gestion des flux de données](analytics-data-feed/df-manage-feeds.md)
   + [Gestion des tâches relatives aux flux de données](analytics-data-feed/df-manage-jobs.md)
   + Contenu des flux de données {#data-feed-contents}
-    + [Aperçu du contenu du flux de données](analytics-data-feed/c-df-contents/datafeeds-contents.md)
+    + [Vue d’ensemble du contenu du flux de données](analytics-data-feed/c-df-contents/datafeeds-contents.md)
     + [Mesures calculées](analytics-data-feed/c-df-contents/datafeeds-calculate.md)
     + [Référence des colonnes de données](analytics-data-feed/c-df-contents/datafeeds-reference.md)
     + [Recherche d’événement de page](analytics-data-feed/c-df-contents/datafeeds-page-event.md)
@@ -30,13 +28,14 @@ ht-degree: 94%
     + [Recherche d’eVar de marchandisage](analytics-data-feed/c-df-contents/merchandising-evar-lookup.md)
     + [Caractères spéciaux](analytics-data-feed/c-df-contents/datafeeds-spec-chars.md)
     + [Accès tardifs](analytics-data-feed/c-df-contents/late-arriving-hits.md)
+    + [Données DMA](analytics-data-feed/c-df-contents/dma-data.md)
   + [FAQ sur les flux de données](analytics-data-feed/df-faq.md)
   + [Bonnes pratiques relatives aux flux de données](analytics-data-feed/data-feeds-best-practices.md)
   + [Résolution des problèmes liés aux flux de données](analytics-data-feed/troubleshooting.md)
 + Entrepôt de données {#data-warehouse}
   + [Data Warehouse - Aperçu](data-warehouse/data-warehouse.md)
-  + [Ajouter un groupe d’utilisateurs dans Data Warehouse](data-warehouse/t-dw-group.md)
-  + Créer une demande dans Data Warehouse {#dw-create-request}
+  + [Ajouter un groupe d’utilisateurs et utilisatrices Data Warehouse](data-warehouse/t-dw-group.md)
+  + Créer une demande Data Warehouse {#dw-create-request}
     + [Créer une demande d’entrepôt de données](/help/export/data-warehouse/create-request/t-dw-create-request.md)
     + [Paramètres généraux](/help/export/data-warehouse/create-request/dw-general-settings.md)
     + [Créer votre rapport](/help/export/data-warehouse/create-request/dw-request-build-report.md)
@@ -49,29 +48,29 @@ ht-degree: 94%
   + [Tri par mesure](data-warehouse/sorting-by-metric.md)
   + [Gérer les demandes de Data Warehouse](data-warehouse/data-warehouse-requests-manage.md)
   + [Composants pris en charge dans Data Warehouse](data-warehouse/component-support.md)
-  + [Compatibilité des segments avec l’entrepôt de données](data-warehouse/segment-compatibility.md)
+  + [Compatibilité des segments Data Warehouse](data-warehouse/segment-compatibility.md)
   + [Bonnes pratiques relatives à Data Warehouse](data-warehouse/data-warehouse-bp.md)
 + FTP et SFTP {#ftp-and-sftp}
   + [Utilisation de FTP et SFTP avec Adobe CX Enterprise](ftp-and-sftp/ftp-overview.md)
   + Configurer des comptes FTP hébergés par Adobe {#set-up-ftp-accounts}
-    + [Configuration de comptes FTP - Aperçu](ftp-and-sftp/c-set-up-ftp-accounts/ftp-accounts.md)
+    + [Configuration de comptes FTP - Vue d’ensemble](ftp-and-sftp/c-set-up-ftp-accounts/ftp-accounts.md)
     + [Classifications](ftp-and-sftp/c-set-up-ftp-accounts/ftp-saint.md)
     + [Sources de données](ftp-and-sftp/c-set-up-ftp-accounts/ftp-datasources.md)
     + [Flux de données](ftp-and-sftp/c-set-up-ftp-accounts/ftp-datafeeds.md)
     + [Rapports distribués sur Data Warehouse](ftp-and-sftp/c-set-up-ftp-accounts/ftp-dw-reports.md)
     + [Rapports distribués sur le Report Builder](ftp-and-sftp/c-set-up-ftp-accounts/ftp-arb-reports.md)
-    + [Engagements de services techniques Adobe Engineering Services avec FTP](ftp-and-sftp/c-set-up-ftp-accounts/ftp-eng-services.md)
+    + [Engagements Adobe Engineering Services avec le FTP](ftp-and-sftp/c-set-up-ftp-accounts/ftp-eng-services.md)
   + [Limitations du FTP et conservation des données](ftp-and-sftp/ftp-limits.md)
-  + [Suppression des données et des comptes liés au FTP](ftp-and-sftp/ftp-delete.md)
+  + [Supprimer les données FTP et les comptes FTP](ftp-and-sftp/ftp-delete.md)
   + [Restauration des données et des comptes FTP supprimés](ftp-and-sftp/ftp-restore.md)
   + [Mettre à niveau les serveurs FTP Adobe](ftp-and-sftp/ftp-upgrade.md)
-  + [Utilisation du mode FTP passif](ftp-and-sftp/ftp-passive.md)
+  + [Utiliser le mode FTP passif](ftp-and-sftp/ftp-passive.md)
   + [Temps de traitement du FTP](ftp-and-sftp/ftp-processing.md)
-  + Secure File Transfer Protocole {#secure-file-transfer-protocol}
+  + Secure File Transfer Protocol (SFTP) {#secure-file-transfer-protocol}
     + [Mise à niveau des services SFTP - FAQ](ftp-and-sftp/c-sftp/sftp-upgrade.md)
-    + [Protocole de transfert de fichiers sécurisé - Aperçu](ftp-and-sftp/c-sftp/ftp-sftp.md)
+    + [Secure File Transfer Protocol - Vue d’ensemble](ftp-and-sftp/c-sftp/ftp-sftp.md)
     + [Connexion à un compte FTP Adobe par SFTP](ftp-and-sftp/c-sftp/ftp-sftp-connect.md)
-    + [Envoi de données Adobe vers un compte FTP externe par SFTP](ftp-and-sftp/c-sftp/ftp-sftp-transfer.md)
+    + [Envoyer des données Adobe vers un compte FTP externe avec le SFTP](ftp-and-sftp/c-sftp/ftp-sftp-transfer.md)
     + [Envoi de requêtes Data Warehouse vers les serveurs SFTP](ftp-and-sftp/c-sftp/ftp-sftp-dw.md)
     + [Connexion à Adobe via SFTP sans mot de passe](ftp-and-sftp/c-sftp/ftp-sftp-cert-auth.md)
 + [API ADOBE ANALYTICS](https://developer.adobe.com/analytics-apis/docs/2.0/?lang=fr)

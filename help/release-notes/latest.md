@@ -39,14 +39,14 @@ topic_v2:
     internal-label: Data collection
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 1cf0bd3b9f7b10b4c1001359c37a8a336c23b27d
+source-git-commit: 63fd2c99dcb3dd4abc07c1a49ce7cae813c5d929
 workflow-type: tm+mt
-source-wordcount: '2008'
-ht-degree: 24%
+source-wordcount: '2173'
+ht-degree: 23%
 ---
 # Notes de mise à jour actuelles d’Adobe Analytics (octobre à décembre 2026)
 
-**Dernière mise à jour** : 11 décembre 2026
+**Dernière mise à jour** : 16 décembre 2026
 
 Ces notes de mise à jour couvrent la période de publication d’octobre 2026. Les mises à jour d’Adobe Analytics fonctionnent sur un [modèle de diffusion continue](releases.md) qui permet une approche plus évolutive et plus progressive du déploiement des fonctionnalités. Par conséquent, ces notes de mise à jour sont mises à jour plusieurs fois par mois. Veuillez les vérifier régulièrement.
 
@@ -82,6 +82,12 @@ Ces notes de mise à jour couvrent la période de publication d’octobre 2026. 
 **Rapports planifiés** : AN-512029, AN-498635, AN-494373, AN-493900
 **Segmentation** : AN-501768, AN-504667, AN-510436, AN-510285, AN-513289, AN-458284, AN-463078
 **Autre** : AN-511521, AN-508173, AN-508526, AN-510535, AN-504260, AN-502125, AN-501895, AN-504002, AN-498558, AN-497014, AN-495628, AN-499726, AN-499399, AN-510733
+
+### Avis importants pour les administrateurs d’Adobe Analytics {#admin}
+
+| Avis | Date d’ajout ou de mise à jour | Description |
+| --- | --- | --- |
+| **Modification à venir des données DMA dans les flux de données** | 15 Décembre 2026 | Nielsen a mis à jour les conditions de licence de ses données de zone de marché désignée (DMA) en ce qui concerne les flux de données. À compter du **31 mars 2027**, les colonnes `geo_dma` et `m_geo_dma` des flux de données ne sont renseignées que pour les organisations qui ont un contrat de licence directement avec Nielsen. Pour toutes les autres organisations, ces colonnes restent dans les flux de données afin que les configurations de flux existantes continuent à fonctionner, mais elles contiennent une chaîne vide (`""`) dans les fichiers nouvellement diffusés.<p>Cette modification n’a aucune incidence sur les données DMA dans Analysis Workspace, Data Warehouse ou les rapports planifiés. Les fichiers de flux de données livrés avant le 31 mars 2027 ne sont pas modifiés.</p><p>Si votre organisation s’appuie sur les données DMA dans les flux de données, commencez le processus de licence de Nielsen bien avant le 31 mars 2027 afin d’éviter toute interruption.</p><p>Pour plus d’informations, notamment sur la manière d’activer les données DMA pour votre organisation après l’obtention d’une licence Nielsen, consultez [Données DMA dans les flux de données](/help/export/analytics-data-feed/c-df-contents/dma-data.md).</p> |
 
 ### Avis de fin de vie {#eol}
 
