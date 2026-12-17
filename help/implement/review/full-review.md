@@ -45,7 +45,7 @@ Pourquoi devriez-vous passer votre implémentation en revue tous les 6 mois ? P
 
 ## &#x200B;1. Assurez-vous que l’implémentation est toujours en phase avec les besoins de votre entreprise
 
-Rencontrez la personne propriétaire de l’entreprise et/ou les analystes afin d’examiner l’évolution des besoins. Si votre implémentation ne satisfait pas certains besoins ou opportunités de mesure, déterminez comment mettre à jour vos KPI et vos plans de mesure. N’oubliez pas d’enregistrer vos modifications dans vos [BRD et SDR](https://experienceleague.adobe.com/en/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document).
+Rencontrez la personne propriétaire de l’entreprise et/ou les analystes afin d’examiner l’évolution des besoins. Si votre implémentation ne satisfait pas certains besoins ou opportunités de mesure, déterminez comment mettre à jour vos KPI et vos plans de mesure. N’oubliez pas d’enregistrer vos modifications dans vos [BRD et SDR](https://experienceleague.adobe.com/fr/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document).
 
 ## &#x200B;2. Assurez-vous que vos mesures et variables fonctionnent toujours correctement
 
