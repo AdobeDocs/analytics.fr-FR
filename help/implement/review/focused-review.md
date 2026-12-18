@@ -32,27 +32,27 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 9a50beeb0aa51cf9f4baf212566947c14029ce8e
+source-git-commit: aba67b7bcaf7b1676a9477af90f410f00a16f305
 workflow-type: tm+mt
-source-wordcount: '535'
-ht-degree: 62%
+source-wordcount: '530'
+ht-degree: 53%
 ---
 # Révision ciblée (après chaque nouvelle version du site web)
 
-Pourquoi devriez-vous réviser votre implémentation plusieurs fois par an ? Parce qu’ainsi, vous pouvez résoudre les problèmes liés à la qualité des données à un stade précoce. Si vous effectuez régulièrement cette révision ciblée après chaque mise à jour de site web, vous constaterez que vos [révisions complètes](/help/implement/review/full-review.md) semestrielles sont beaucoup plus faciles. Vous empêcherez également les petits problèmes de se transformer en problèmes de mégadonnées qui pourraient éroder la confiance des parties prenantes.
+Pourquoi devriez-vous réviser votre implémentation plusieurs fois par an ? Parce qu’ainsi, vous pouvez résoudre les problèmes liés à la qualité des données à un stade précoce. Si vous effectuez régulièrement cette révision ciblée après chaque mise à jour de site web, vous constaterez que vos [révisions complètes bisannuelles](/help/implement/review/full-review.md) sont beaucoup plus faciles. Vous empêcherez également les petits problèmes de se transformer en problèmes de mégadonnées qui pourraient éroder la confiance des parties prenantes.
 
 ## &#x200B;1. Commencez par vos 5 principaux indicateurs clés de performance
 
-Connaître vos 5 principaux indicateurs clés de performances (KPI) vous aidera à déterminer les mesures et dimensions associées que vous devez examiner. Si vous n’avez pas actualisé vos KPI au cours des 6 derniers mois ou si votre entreprise n’a pas encore créé d’KPI, suivez [ces instructions](/help/implement/review/define-kpis.md).
+La connaissance de vos 5 principaux indicateurs de performance clés (KPI) vous aide à déterminer les mesures et dimensions associées que vous devez examiner. Si vous n’avez pas actualisé vos indicateurs de performance clés au cours des 6 derniers mois ou si votre entreprise n’a pas encore créé d’indicateurs de performance clés, suivez [ces instructions](/help/implement/review/define-kpis.md).
 
 ## &#x200B;2. Assurez-vous que vos mesures et variables d’indicateurs clés de performance fonctionnent toujours correctement
 
-Rappelez-vous qu’au fil du temps, les mises à jour du code peuvent avoir des ramifications inattendues. Vérifiez que toutes les mesures et dimensions associées à vos [cinq principaux indicateurs clés de performance](/help/implement/review/define-kpis.md) fonctionnent toujours correctement. Idéalement, faites cela juste après une mise à jour de site web. Si vous ne l’avez pas fait au cours des derniers mois, faites-le *maintenant*. Pour ce faire :
+Rappelez-vous qu’au fil du temps, les mises à jour du code peuvent avoir des ramifications inattendues. Vérifiez que toutes les mesures et dimensions associées à vos [cinq principaux indicateurs clés de performance](/help/implement/review/define-kpis.md) fonctionnent toujours correctement. Idéalement, faites cela juste après une mise à jour de site web. Si vous ne l&#39;avez pas fait au cours des derniers mois, faites-le *maintenant*. Pour ce faire :
 
-* Créez des tableaux de bord pour afficher les vues de tendances horaires de ces mesures et variables importantes (ou définissez des [alertes](/help/components/alerts/alerts-overview.md) pour chaque mesure). Ensuite, surveillez-les pendant un jour ou deux pour vous assurer que vous obtenez les données attendues et que celles-ci sont correctes. Recherchez les points d’inflexion. Soyez prêt à résoudre immédiatement les problèmes critiques. Si vous constatez des incohérences, consultez la couche de données, les règles du gestionnaire de balises et les règles de traitement pour en savoir plus.
-* Exécutez à nouveau [Analytics Health Dashboard](https://express.adobe.com/page/tnNQGNlfzta3b/) pour surveiller les tendances générales des mesures et variables de vos indicateurs clés de performance.
+* Créez des tableaux de bord pour afficher les vues de tendances horaires de ces mesures et variables importantes (ou définissez [alertes](/help/components/alerts/alerts-overview.md) pour chaque mesure). Ensuite, surveillez-les pendant un jour ou deux pour vous assurer que vous obtenez les données attendues et que celles-ci sont correctes. Recherchez les points d’inflexion. Soyez prêt à résoudre immédiatement les problèmes critiques. Si vous constatez des incohérences, consultez la couche de données, les règles du gestionnaire de balises et les règles de traitement pour en savoir plus.
+* Exécutez à nouveau [Analytics Health Dashboard](https://adobe.ly/aahealth) pour surveiller les tendances générales des mesures et variables de vos indicateurs clés de performance.
 
-*Pour plus d’informations concernant les manières de vous assurer que vos mesures et variables fonctionnent correctement, [consultez les conseils](https://experienceleaguecommunities.adobe.com/t5/adobe-analytics-discussions/my-five-best-tips-for-keeping-adobe-analytics-humming/td-p/388608?profile.language=fr) de Sarah Owen, Adobe Analytics Champion.*
+*Pour plus d’informations concernant les manières de vous assurer que vos mesures et variables fonctionnent correctement, [consultez les conseils](https://experienceleaguecommunities.adobe.com/adobe-analytics-3/my-five-best-tips-for-keeping-adobe-analytics-humming-1134?lang=fr) de Sarah Owen, Adobe Analytics Champion.*
 
 ## &#x200B;3. Examinez minutieusement les données de la section mise à jour de votre site
 
@@ -62,9 +62,9 @@ Assurez-vous que la dernière mise à jour du site n’a pas eu d’incidence n�
 
 Si vous avez récemment ajouté ou modifié des mesures ou des variables, vous devez mettre à jour votre document d’exigences de l’entreprise (BRD) et votre document de référence pour la conception de solution (SDR).
 
-Si vous ne disposez pas de la documentation relative à votre implémentation, exportez une liste de variables et créez votre BRD ou votre SDR à l’aide de [ce modèle](https://experienceleague.adobe.com/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document.html?lang=fr#implementation).
+Si vous ne disposez pas de documentation sur votre implémentation, exportez une liste de variables et créez votre BRD ou votre SDR à l’aide de [ce modèle](https://experienceleague.adobe.com/fr/docs/analytics-learn/tutorials/implementation/implementation-basics/creating-a-business-requirements-document).
 
-## &#x200B;5. Combler immédiatement les lacunes que vous découvrez dans la qualité de vos données
+## &#x200B;5. Combler immédiatement les lacunes que vous constatez dans la qualité de vos données
 
 Évaluez la situation et élaborez un plan pour rectifier les données. Apportez ensuite les modifications nécessaires, mettez à jour votre documentation et informez les parties prenantes des modifications effectuées.
 
