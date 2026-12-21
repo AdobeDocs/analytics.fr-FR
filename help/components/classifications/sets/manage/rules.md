@@ -23,14 +23,14 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: adb1abb0c0eab08dff8debe57bb52ec098df2a56
+source-git-commit: 5ca8959b37d41b78a6c70fa248cab94cd9866def
 workflow-type: tm+mt
-source-wordcount: '1694'
+source-wordcount: '1757'
 ht-degree: 13%
 ---
 # Règles des ensembles de classifications
 
-Vous utilisez des règles pour prendre en charge les classifications automatiques dans les scénarios où votre dimension clé change constamment. La mise à jour des classifications par le biais du [chargement](/help/components/classifications/sets/manage/schema.md#upload) ou de l’[automatisation](/help/components/classifications/sets/manage/schema.md#automate) devient un processus laborieux ou ne dispose pas de classification appropriée pour les nouvelles valeurs de dimension. Par exemple, les campagnes internes, les codes de suivi ou les SKU de produit.
+Vous utilisez des règles pour prendre en charge les classifications automatiques dans les scénarios où votre dimension clé change constamment. La mise à jour des classifications par le biais du [chargement](/help/components/classifications/sets/manage/schema.md#upload) ou de l’[automatisation](/help/components/classifications/sets/manage/schema.md#automate) devient un processus laborieux ou ne comporte pas de classification appropriée pour les nouvelles valeurs de dimension. Par exemple, les campagnes internes, les codes de suivi ou les SKU de produit.
 
 La dimension doit contenir des valeurs qui vous permettent d’appliquer une ou plusieurs règles afin que vous puissiez dériver des données de classification des valeurs de dimension.
 
@@ -44,28 +44,28 @@ Vous définissez des règles dans le contexte d’un ensemble de classifications
 
 Pour définir un ensemble de règles pour un ensemble de classifications, procédez comme suit :
 
-1. Sélectionnez **[!UICONTROL Composants]** dans la barre de menus supérieure d’Adobe Analytics, puis sélectionnez **[!UICONTROL Ensembles de classifications]**.
+1. Select **[!UICONTROL Composants]** dans la barre de menus supérieure d’Adobe Analytics, puis sélectionnez **[!UICONTROL Ensembles de classifications]**.
 1. Dans **[!UICONTROL Ensembles de classifications]**, sélectionnez l’onglet **[!UICONTROL Ensembles de classifications]**.
 1. Dans le gestionnaire **[!UICONTROL Ensembles de classifications]**, sélectionnez l’ensemble de classifications pour lequel vous souhaitez définir les règles.
-1. Dans la boîte de dialogue **[!UICONTROL Ensemble de classifications : _nom de l’ensemble de classifications_]**, sélectionnez l’onglet **[!UICONTROL Règles]**.
+1. Dans la boîte de dialogue **[!UICONTROL Jeu de classifications : _nom du jeu de classifications_]**, sélectionnez l’onglet **[!UICONTROL Règles]**.
 
-   * Si vous accédez à l’interface **[!UICONTROL Règles]** pour la première fois, ou si vous utilisez l’ancien créateur, une boîte de dialogue s’affiche pour vous aider à commencer. Les options sont les suivantes :
+   * Si vous accédez à l’interface **[!UICONTROL Rules]** pour la première fois, ou si vous utilisez l’ancien créateur, une boîte de dialogue s’affiche pour vous aider à démarrer. Les options sont les suivantes :
 
-     * **Migration des règles existantes**. Importez vos règles de classification actuelles et continuez à travailler avec ces règles dans la nouvelle interface. Vos règles existantes sont conservées et converties au nouveau format.
-       * Sélectionnez **[!UICONTROL Migrer les règles]** pour continuer.
+     * **Migrer les règles existantes**. Importez vos règles de classification actuelles et continuez à travailler avec ces règles dans la nouvelle interface. Vos règles existantes sont conservées et converties au nouveau format.
+       * Select **[!UICONTROL Migrer les règles]** pour continuer.
        * Dans la boîte de dialogue **[!UICONTROL Confirmer la migration]**, lisez les implications de la migration.
-         * Sélectionnez **[!UICONTROL Migrer les règles]** pour confirmer la migration. Une fois la migration terminée, utilisez l’interface [Ensemble de règles](#rule-set-interface) pour créer de nouvelles règles et modifier vos règles migrées existantes.
-         * Sélectionnez **[!UICONTROL Annuler]** pour annuler la migration
+         * Select **[!UICONTROL Migrer les règles]** pour confirmer la migration. Une fois la migration terminée, utilisez l’[interface d’ensemble de règles](#rule-set-interface) pour créer de nouvelles règles et modifier vos règles migrées existantes.
+         * Select **[!UICONTROL Annuler]** pour annuler la migration
 
-     * **Recommencer**. Créez de toutes pièces des règles de classification à l’aide du nouveau créateur de règles. Sélectionnez cette option si vous souhaitez reconcevoir votre logique de classification ou repartir de zéro avec de nouvelles règles de classification.
-       * Sélectionnez **[!UICONTROL Créer de nouvelles règles]** pour continuer.
-       * Dans la boîte de dialogue **[!UICONTROL Confirmer le nouveau démarrage]**, lisez les implications d’un nouveau démarrage.
-         * Sélectionnez **[!UICONTROL Démarrer à nouveau]** pour confirmer un nouveau démarrage et ignorer les règles existantes. Utilisez l’interface [Ensemble de règles](#rule-set-interface) pour créer des règles.
+     * **Redémarrer**. Créez de toutes pièces des règles de classification à l’aide du nouveau créateur de règles. Select cette option si vous souhaitez reconcevoir votre logique de classification ou repartir de zéro avec de nouvelles règles de classification.
+       * Select **[!UICONTROL Créez de nouvelles règles]** pour continuer.
+       * Dans la boîte de dialogue **[!UICONTROL Confirmer le nouveau démarrage]**, lisez les implications d&#39;un nouveau démarrage.
+         * Select **[!UICONTROL Démarrer à nouveau]** pour confirmer un nouveau démarrage et ignorer les règles existantes. Utilisez l’interface de [jeu de règles](#rule-set-interface) pour créer de nouvelles règles.
          * Sélectionnez **[!UICONTROL Annuler]** pour annuler.
 
 
-     * **Utiliser l’interface héritée**. Continuez à utiliser l’interface précédente du créateur de règles. Vous pouvez migrer vers la nouvelle expérience à tout moment lorsque vous êtes prêt(e).
-       * Sélectionnez **[!UICONTROL Accéder à l’interface héritée]** pour continuer. Vous accédez à l’interface héritée **[!UICONTROL Créateur de règles de classification]**.
+     * **Utiliser l&#39;interface héritée**. Continuez à utiliser l’interface précédente du créateur de règles. Vous pouvez migrer vers la nouvelle expérience à tout moment lorsque vous êtes prêt(e).
+       * Select **[!UICONTROL Accédez à l’interface héritée]** pour continuer. Vous accédez à l’interface héritée du **[!UICONTROL Créateur de règles de classification]**.
 
    * Si vous avez déjà migré des règles ou créé de nouvelles règles pour un ensemble de classifications, vous accédez directement à l’interface Ensemble de règles .
 
@@ -81,30 +81,31 @@ Pour définir un ensemble de règles pour un ensemble de classifications, procé
 
 Pour créer ou modifier des règles, utilisez l’interface Ensemble de règles .
 
-![Interface du jeu de règles](assets/rulesets-ui.png)
+![Interface de l&#39;ensemble de règles](assets/rulesets-ui.png)
 
 | | Nom | Description |
 |---|---|---|
 | 1 | **[!UICONTROL Fonctions]** | Utilisez la zone **[!UICONTROL Fonctions]** pour sélectionner vos fonctions, puis faites-les glisser vers le créateur d’ensembles de règles. |
-| 2 | **Créateur de jeux de règles** | Vous créez votre jeu de règles à l’aide d’une ou de plusieurs règles. Une règle est l’implémentation d’une fonction et est toujours associée à une seule fonction. Une fonction peut comporter plusieurs opérateurs et opératrices. Vous créez une règle en faisant glisser et en déposant une fonction dans le créateur d’ensembles de règles. Le type de fonction définit l’interface de la règle. <br/>Consultez la section [Interface de règle](#rule-interface) pour plus dʼinformations.<br/>Vous pouvez insérer des fonctions n’importe où, et les fonctions sont exécutées en séquence pour déterminer les valeurs finales des classifications.<br/>Utilisez **[!UICONTROL Tout réduire]** pour réduire toutes les règles et **[!UICONTROL Tout développer]** pour développer toutes les règles. |
-| 3 | **[!UICONTROL Statut]** | Affichez le statut et la date de dernière modification de l’ensemble de règles. <br/>Sélectionnez **[!UICONTROL Activer]** pour activer l’ensemble de règles. <br/>Sélectionnez **[!UICONTROL Désactiver]** pour désactiver l’ensemble de règles. |
-| 4 | **[!UICONTROL Recherche en amont]** | Spécifiez l’intervalle de recherche en amont pour l’ensemble de règles.<br/>Sélectionnez une option (de 1 mois à 6 mois) dans le menu déroulant.<br/>Sélectionnez **[!UICONTROL Effectuer une recherche en amont]** pour effectuer une recherche en amont à l’aide de la période de recherche en amont sélectionnée. |
-| 5 | **[!UICONTROL Options de test]** | Utilisez des exemples de valeurs de dimension clés pour tester les classifications : <ul><li>Ajoutez ou collez des valeurs dans la zone de texte **[!UICONTROL Exemples de clés]**.<br/>Cochez la case **[!UICONTROL Mémoriser les exemples de clés]** pour vous assurer que les exemples de clés persistent dans différentes utilisations de l’interface de l’ensemble de règles.</li><li>Sélectionnez **[!UICONTROL Tester l’ensemble de règles]** pour tester l’ensemble de règles.</li></ul> |
+| 2 | **Créateur de jeux de règles** | Vous créez votre jeu de règles à l’aide d’une ou de plusieurs règles. Une règle est l’implémentation d’une fonction et est toujours associée à une seule fonction. Une fonction peut comporter plusieurs opérateurs et opératrices. Vous créez une règle en faisant glisser et en déposant une fonction dans le créateur d’ensembles de règles. Le type de fonction définit l’interface de la règle. <br/>Consultez la section [Interface de règle](#rule-interface) pour plus dʼinformations.<br/>Vous pouvez insérer des fonctions n&#39;importe où, et les fonctions sont exécutées en séquence pour déterminer les valeurs finales des classifications.<br/>Utilisez **[!UICONTROL Réduire tout]** pour réduire toutes les règles et **[!UICONTROL Développer tout]** pour développer toutes les règles. |
+| 3 | **[!UICONTROL Statut]** | Affichez le statut et la date de dernière modification de l’ensemble de règles. <br/>Select **[!UICONTROL Activer]** pour activer l’ensemble de règles. <br/>Select **[!UICONTROL Désactiver]** pour désactiver l’ensemble de règles. |
+| 4 | **[!UICONTROL Remplacer Les Valeurs]** | Select comment remplacer des valeurs. <ul><li>**[!UICONTROL Écraser toute valeur existante]**. Remplace une valeur qui existe déjà dans les données de classification.</li><li>**[!UICONTROL Remplacer uniquement les valeurs non définies]**. Remplace uniquement une valeur qui n’est pas définie (non définie).</li></ul>Exemple :<table><thead><tr><th scope="col">Paramètre</th><th scope="col">Données existantes</th><th scope="col">Résultat de la règle</th><th scope="col">Résultat</th></tr></thead><tbody><tr><td>Remplacer toutes les valeurs existantes</td><td>Partenaire</td><td>Adresse électronique</td><td>**Adresse électronique**</td></tr><tr><td>Remplacer uniquement les valeurs non définies</td><td>Partenaire</td><td>Adresse électronique</td><td>**Partenaire**</td></tr><tr><td>Remplacer uniquement les valeurs non définies</td><td>*Annuler*</td><td>Adresse électronique</td><td>**Adresse électronique**</td></tr></tbody></table> |
+| 5 | **[!UICONTROL Recherche en amont]** | Spécifiez l’intervalle de recherche en amont pour l’ensemble de règles.<br/>Select une option (de 1 mois à 6 mois) à partir du menu déroulant.<br/>Select **[!UICONTROL Effectuez une recherche en amont]** pour effectuer une recherche en amont à l’aide de la période de recherche en amont sélectionnée. |
+| 6 | **[!UICONTROL Options de test]** | Utilisez des exemples de valeurs de dimension clés pour tester les classifications : <ul><li>Ajoutez ou collez des valeurs dans la zone de texte **[!UICONTROL Exemples de clés]**.<br/>Vérifiez **[!UICONTROL Mémorisez les exemples de clés]** pour vous assurer que les exemples de clés persistent selon les différentes utilisations de l’interface de l’ensemble de règles.</li><li>Select **[!UICONTROL Tester le jeu de règles]** pour tester votre jeu de règles.</li></ul> |
 
 
 ## Interface des règles
 
 Vous définissez chaque règle individuelle dans le jeu de règles de l’interface Règle. L’interface se compose des éléments suivants :
 
-![&#x200B; Interface des règles &#x200B;](assets/rule-ui.png)
+![Interface des règles](assets/rule-ui.png)
 
 | | Description |
 |---|---|
 | 1 | Nom de la fonction sélectionnée et entrée saisie pour la fonction. |
-| 2 | Entrée de la fonction sélectionnée. L’entrée dépend de la fonction sélectionnée. Par exemple, pour la fonction **[!UICONTROL Expression régulière]**, l’entrée est une expression régulière. Et pour la fonction **[!UICONTROL Split]**, l’entrée est un jeton. Saisissez l’entrée appropriée pour la fonction spécifique. Par exemple, `^(.+)\:(.+)\:(.+)$` une expression régulière qui identifie trois classifications dans un code de campagne interne. |
-| 3 | Chaque opération définit une classification spécifique sur une valeur. <br/>Sélectionnez une classification dans le menu déroulant **[!UICONTROL Définir la classification]** et saisissez une valeur pour **[!UICONTROL à]**. <br/>Utilisez ![CrossSize400](/help/assets/icons/CrossSize400.svg) pour supprimer une opération de la liste. |
-| 4 | Sélectionnez ![Ajouter](/help/assets/icons/Add.svg) **[!UICONTROL Ajouter une opération]** pour ajouter une opération supplémentaire à la fonction. |
-| 5 | Sélectionnez ![ChevronDown](/help/assets/icons2/ChevronDown.svg) pour réduire la règle. Sélectionnez ![ChevronLeft](/help/assets/icons/ChevronLeft.svg) pour développer la règle.<br/>Sélectionnez ![CrossSize400](/help/assets/icons/CrossSize400.svg) pour supprimer la règle. |
+| 2 | Entrée de la fonction sélectionnée. L’entrée dépend de la fonction sélectionnée. Par exemple, pour la fonction **[!UICONTROL Expression régulière]**, l’entrée est une expression régulière. Et pour la fonction **[!UICONTROL Split]**, l’entrée est un jeton. Saisissez l’entrée appropriée pour la fonction spécifique. Par exemple, `^(.+)\:(.+)\:(.+)$` pour une expression régulière qui identifie trois classifications dans un code de campagne interne. |
+| 3 | Chaque opération définit une classification spécifique sur une valeur. <br/>Select une classification dans le menu déroulant **[!UICONTROL Définir la classification]** et saisissez une valeur pour **[!UICONTROL à]**. <br/>Utilisez ![CrossSize400](/help/assets/icons/CrossSize400.svg) pour supprimer une opération de la liste. |
+| 4 | Select ![Ajouter](/help/assets/icons/Add.svg) **[!UICONTROL Ajouter une opération]** pour ajouter une opération supplémentaire à la fonction. |
+| 5 | Select ![ChevronDown](/help/assets/icons2/ChevronDown.svg) pour réduire la règle. Select ![ChevronLeft](/help/assets/icons/ChevronLeft.svg) pour développer la règle.<br/>Select ![CrossSize400](/help/assets/icons/CrossSize400.svg) pour supprimer la règle. |
 
 ## Référence de fonction
 
@@ -123,11 +124,11 @@ Saisissez une valeur pour **[!UICONTROL Commence par]**. Par exemple : `em`.
 
 #### Cas d’utilisation
 
-Vous souhaitez définir une règle pour affecter la `Email` comme valeur de la classification **[!UICONTROL Canal]** lorsque la valeur de la dimension clé Campagne interne commence par `em` (par exemple : `em:FY2025:Summer Sale`).
+Vous souhaitez définir une règle pour affecter `Email` comme valeur pour la classification **[!UICONTROL Canal]** lorsque la valeur de la dimension clé Campagne interne commence par `em` (par exemple : `em:FY2025:Summer Sale`).
 
 >[!BEGINTABS]
 
->[!TAB Règle ]
+>[!TAB Règle]
 
 ![Règle - Commence Par](assets/rule-startswith.png)
 
@@ -153,11 +154,11 @@ Saisissez une valeur pour **[!UICONTROL Se termine par]**. Par exemple : `2025`
 
 #### Cas d’utilisation
 
-Vous souhaitez définir une règle pour affecter la `2025` comme valeur à la classification **[!UICONTROL Year]** lorsque la valeur de la dimension clé Internal Campaign contient des `2025` (par exemple : `em:Summer Sale:FY2025`).
+Vous souhaitez définir une règle pour affecter `2025` comme valeur à la classification **[!UICONTROL Year]** lorsque la valeur de la dimension clé Campagne interne contient `2025` (par exemple : `em:Summer Sale:FY2025`).
 
 >[!BEGINTABS]
 
->[!TAB Règle ]
+>[!TAB Règle]
 
 ![Règle - Se Termine Par](assets/rule-endswith.png)
 
@@ -182,14 +183,14 @@ Saisissez une valeur pour **[!UICONTROL Contient]**. Par exemple : `Winter`.
 
 #### Cas d’utilisation
 
-Vous souhaitez définir une règle pour affecter des `Winter Sale` en tant que valeur à la classification **[!UICONTROL Type]** lorsque la valeur de la dimension clé Campagne interne contient des `Winter` (par exemple : `fb:Winter:FY2024`).
+Vous souhaitez définir une règle pour affecter `Winter Sale` en tant que valeur à la classification **[!UICONTROL Type]** lorsque la valeur de la dimension clé Campagne interne contient `Winter` (par exemple : `fb:Winter:FY2024`).
 
 
 >[!BEGINTABS]
 
->[!TAB Règle ]
+>[!TAB Règle]
 
-![&#x200B; Règle - Contient &#x200B;](assets/rule-contains.png)
+![Règle - Contient](assets/rule-contains.png)
 
 >[!TAB Résultats du test]
 
@@ -208,22 +209,22 @@ Définit une classification basée sur une valeur spécifique qui correspond à 
 
 #### Entrée requise
 
-Saisissez une valeur pour **[!UICONTROL Correspond]**. Par exemple : `em:Summer:2025`.
+Saisissez une valeur pour **[!UICONTROL Correspond à]**. Par exemple : `em:Summer:2025`.
 
 #### Cas d’utilisation
 
-Vous souhaitez définir une règle pour affecter des `Email` en tant que valeur à la classification **[!UICONTROL Canal]**, `Summer Sale` en tant que valeur à la classification **[!UICONTROL Type]** et `2025` à la classification **[!UICONTROL Année]**. Mais uniquement lorsque la valeur de la dimension clé Campagne interne correspond à `em:Summer:2025`.
+Vous souhaitez définir une règle pour affecter `Email` en tant que valeur à la classification **[!UICONTROL Canal]**, `Summer Sale` en tant que valeur à la classification **[!UICONTROL Type]** et `2025` à la classification **[!UICONTROL Year]**. Mais uniquement lorsque la valeur de la dimension clé Campagne interne correspond à `em:Summer:2025`.
 
 
 >[!BEGINTABS]
 
->[!TAB Règle ]
+>[!TAB Règle]
 
-![Règle - Correspond](assets/rule-matches.png)
+![Règle - Correspond À](assets/rule-matches.png)
 
 >[!TAB Résultats du test]
 
-![Règle - Correspond](assets/rule-matches-test.png)
+![Règle - Correspond À](assets/rule-matches-test.png)
 
 >[!ENDTABS]
 
@@ -242,13 +243,13 @@ Saisissez une valeur pour **[!UICONTROL Expression régulière]**. Par exemple 
 
 #### Cas d’utilisation
 
-Définissez une règle pour affecter des valeurs aux classifications **[!UICONTROL Canal]**, **[!UICONTROL Type]** et **[!UICONTROL Année]** en appliquant le `^(.+)\:(.+)\:FY(.+)$` d’expression régulière et en utilisant des groupes de correspondance (`$1`, `$2` et `$3`) à la dimension de clé Campagne interne.
+Définissez une règle pour affecter des valeurs aux classifications **[!UICONTROL Canal]**, **[!UICONTROL Type]** et **[!UICONTROL Year]** en appliquant l’expression régulière `^(.+)\:(.+)\:FY(.+)$` et en utilisant des groupes de correspondance (`$1`, `$2` et `$3`) à la dimension de clé de campagne interne.
 
 >[!BEGINTABS]
 
->[!TAB Règle ]
+>[!TAB Règle]
 
-![Règle - Expression régulière &#x200B;](assets/rule-regex.png)
+![Règle - Expression régulière](assets/rule-regex.png)
 
 >[!TAB Résultats du test]
 
@@ -264,7 +265,7 @@ Consultez ci-dessous un tableau de référence des expressions régulières.
 
 | Expression régulière | Description |
 |---|---|
-| `(?ms)` | Faites correspondre l’ensemble de l’expression régulière par rapport à une entrée multiligne, ce qui permet au caractère générique `.` de correspondre à n’importe quel caractère de nouvelle ligne |
+| `(?ms)` | Associez l’ensemble de l’expression régulière à une entrée multiligne, ce qui permet au caractère générique `.` de correspondre à n’importe quel caractère de nouvelle ligne |
 | `(?i)` | Faites correspondre l’expression régulière entière pour qu’elle ne respecte pas la casse |
 | `[abc]` | N’importe quel caractère parmi a, b ou c |
 | `[^abc]` | N’importe quel caractère sauf a, b ou c |
@@ -306,11 +307,11 @@ Saisissez une valeur pour **[!UICONTROL Fractionner]**. Par exemple : `:`.
 
 #### Cas d’utilisation
 
-Vous souhaitez définir une règle qui fractionne les valeurs de la dimension clé Campagne interne vers les classifications **[!UICONTROL Canal]**, **[!UICONTROL Type]** et **[!UICONTROL Année]** en fonction du `:` **[!UICONTROL Jeton]**.
+Vous souhaitez définir une règle qui divise les valeurs de la dimension clé Campagne interne en classifications **[!UICONTROL Canal]**, **[!UICONTROL Type]** et **[!UICONTROL Année]** basées sur le `:` **[!UICONTROL Jeton]**.
 
 >[!BEGINTABS]
 
->[!TAB Règle ]
+>[!TAB Règle]
 
 ![Règle - Fractionner](assets/rule-split.png)
 
@@ -329,7 +330,7 @@ La dernière règle détermine la valeur de la classification si :
 * Une valeur de dimension de clé est mise en correspondance avec plusieurs règles.
 * L’ensemble de règles contient des règles avec la même opération **[!UICONTROL Définir la classification]**.
 
-Classez l’opération **[!UICONTROL Définir la classification]** la plus importante dans la dernière règle de votre ensemble de règles.
+Classez l’opération **[!UICONTROL Définir la classification]** la plus importante dans le cadre de la dernière règle de votre ensemble de règles.
 
 Si vous créez plusieurs règles qui ne partagent pas la même opération **[!UICONTROL Définir la classification]**, l’ordre de traitement n’a pas d’importance.
 
@@ -338,8 +339,8 @@ Si vous créez plusieurs règles qui ne partagent pas la même opération **[!UI
 
 Vous souhaitez classer avec la classification **[!UICONTROL Type]** le type de recherche que les utilisateurs effectuent à l’aide de la chaîne de recherche comme dimension clé. Par exemple, en utilisant cet ensemble de règles :
 
-![&#x200B; Priorité des règles &#x200B;](assets/rule-priority.png)
+![Priorité des règles](assets/rule-priority.png)
 
-* Lorsqu’un utilisateur ou une utilisatrice recherche des `Cowboys with Tony Romo`, `Team` est classé comme **[!UICONTROL Type]**.
-* Lorsqu’un utilisateur ou une utilisatrice recherche des `Cowboys vs. Broncos with Tony Romeo`, `Player` est classé comme **[!UICONTROL Type]**.
-* Lorsqu’un utilisateur ou une utilisatrice recherche des `Cowboys vs. Broncos`, `Team` est classé comme **[!UICONTROL Type]**.
+* Lorsqu’un utilisateur recherche `Cowboys with Tony Romo`, `Team` est classé comme **[!UICONTROL Type]**.
+* Lorsqu’un utilisateur recherche `Cowboys vs. Broncos with Tony Romeo`, `Player` est classé comme **[!UICONTROL Type]**.
+* Lorsqu’un utilisateur recherche `Cowboys vs. Broncos`, `Team` est classé comme **[!UICONTROL Type]**.
